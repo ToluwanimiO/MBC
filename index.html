@@ -13,40 +13,37 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
       rel="stylesheet"
     />
-    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-    <script>
-      tailwind.config = {
-        theme: {
-          screens: { sm: "650px", lg: "950px" },
-          extend: {
-            colors: {
-              red: { DEFAULT: "#b5121b", dark: "#780d14", soft: "#f7dfe0" },
-              navy: { DEFAULT: "#123b59", dark: "#08263d" },
-              bsoft: "#dcebf2",
-              gold: "#d2a84a",
-              gsoft: "#f3e7c9",
-              cream: "#fffdf9",
-              sand: "#f5f1eb",
-              ink: "#18252d",
-              muted: "#65727a",
-              line: "#e8e2da",
-              blush: "#f3c5c3",
-            },
-            fontFamily: {
-              body: ['"DM Sans"', "sans-serif"],
-              display: ['"Playfair Display"', "serif"],
-            },
-          },
-        },
-      };
-    </script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.4"></script>
     <style type="text/tailwindcss">
+      @theme {
+        --breakpoint-sm: 650px;
+        --breakpoint-lg: 950px;
+        --color-red: #b5121b;
+        --color-red-dark: #780d14;
+        --color-red-soft: #f7dfe0;
+        --color-navy: #123b59;
+        --color-navy-dark: #08263d;
+        --color-bsoft: #dcebf2;
+        --color-gold: #d2a84a;
+        --color-gsoft: #f3e7c9;
+        --color-cream: #fffdf9;
+        --color-sand: #f5f1eb;
+        --color-ink: #18252d;
+        --color-muted: #65727a;
+        --color-line: #e8e2da;
+        --color-blush: #f3c5c3;
+        --font-body: "DM Sans", sans-serif;
+        --font-display: "Playfair Display", serif;
+      }
       @layer base {
         body {
           @apply bg-cream text-ink font-body leading-[1.6] overflow-x-hidden;
         }
         img {
           @apply block max-w-full object-cover;
+        }
+        button {
+          @apply cursor-pointer;
         }
         p {
           @apply text-muted;
@@ -108,7 +105,7 @@
           @apply block text-ink text-[0.67rem] font-bold mb-[15px];
         }
         .inp {
-          @apply block w-full bg-cream border border-line rounded-[9px] text-ink text-[0.76rem] mt-[7px] px-[14px] py-[13px] outline-none transition focus:border-red focus:shadow-[0_0_0_3px_rgba(181,18,27,0.1)];
+          @apply block w-full bg-cream border border-line rounded-[9px] text-ink text-[0.76rem] mt-[7px] px-[14px] py-[13px] outline-hidden transition focus:border-red focus:shadow-[0_0_0_3px_rgba(181,18,27,0.1)];
         }
         .reveal {
           @apply opacity-0 translate-y-[26px] transition duration-[800ms];
@@ -175,7 +172,7 @@
           </a>
           <nav
             id="mainNav"
-            class="hidden absolute left-0 right-0 top-[83px] bg-cream px-5 py-[18px] gap-[3px] shadow-[0_20px_30px_rgba(18,59,89,0.1)] lg:!flex lg:static lg:bg-transparent lg:p-0 lg:shadow-none lg:items-center lg:gap-px [&>a]:rounded-[10px] [&>a]:text-muted [&>a]:text-[0.78rem] [&>a]:p-3 [&>a]:transition [&>a:hover]:bg-bsoft [&>a:hover]:text-navy lg:[&>a]:px-[10px] lg:[&>a]:py-2"
+            class="hidden absolute left-0 right-0 top-[83px] bg-cream px-5 py-[18px] gap-[3px] shadow-[0_20px_30px_rgba(18,59,89,0.1)] lg:flex! lg:static lg:bg-transparent lg:p-0 lg:shadow-none lg:items-center lg:gap-px [&>a]:rounded-[10px] [&>a]:text-muted [&>a]:text-[0.78rem] [&>a]:p-3 [&>a]:transition [&>a:hover]:bg-bsoft [&>a:hover]:text-navy lg:[&>a]:px-[10px] lg:[&>a]:py-2"
           >
             <a href="#home">Home</a><a href="#about">About</a
             ><a href="#sermons">Sermons</a><a href="#ministries">Ministries</a
@@ -464,11 +461,11 @@
             <div class="reveal">
               <p class="eyebrow eyebrow-l">The greatest invitation</p>
               <h2 class="h2 text-white text-[clamp(3rem,7vw,5rem)]">
-                Grace is not<br />earned.<br /><em class="!text-blush"
+                Grace is not<br />earned.<br /><em class="text-blush!"
                   >It is received.</em
                 >
               </h2>
-              <p class="!text-white/70 text-[0.86rem] mt-[23px] max-w-[440px]">
+              <p class="text-white/70! text-[0.86rem] mt-[23px] max-w-[440px]">
                 God loves you deeply. Through Jesus Christ, you can be forgiven,
                 restored, made new, and brought into the family of God.
               </p>
@@ -476,7 +473,7 @@
                 class="border-l-2 border-red mt-[31px] max-w-[450px] pl-[17px]"
               >
                 <p
-                  class="!text-white/[0.86] font-display italic text-[1.05rem] leading-[1.35]"
+                  class="text-white/[0.86]! font-display italic text-[1.05rem] leading-[1.35]"
                 >
                   “If anyone is in Christ, the new creation has come: the old
                   has gone, the new is here!”
@@ -579,7 +576,7 @@
                 ><strong class="block font-display text-[1.27rem]"
                   >Christ-centred</strong
                 >
-                <p class="!text-white/70 text-[0.7rem] mt-[7px]">
+                <p class="text-white/70! text-[0.7rem] mt-[7px]">
                   Everything we do points back to Jesus.
                 </p>
               </article>
@@ -588,7 +585,7 @@
                 ><strong class="block font-display text-[1.27rem]"
                   >Word-rooted</strong
                 >
-                <p class="!text-[#5e7480] text-[0.7rem] mt-[7px]">
+                <p class="text-[#5e7480]! text-[0.7rem] mt-[7px]">
                   We believe Scripture shapes everyday life.
                 </p>
               </article>
@@ -605,7 +602,7 @@
                 ></div>
                 <div class="absolute bottom-5 left-5 z-[1] text-white">
                   <strong class="text-[1.35rem]">Life together</strong>
-                  <p class="!text-white/70 text-[0.7rem]">
+                  <p class="text-white/70! text-[0.7rem]">
                     Faith grows in community.
                   </p>
                 </div>
@@ -623,7 +620,7 @@
             >
               “Maranatha — our Lord, come.”
             </blockquote>
-            <p class="!text-white/[0.78] text-[0.87rem] mx-auto max-w-[480px]">
+            <p class="text-white/[0.78]! text-[0.87rem] mx-auto max-w-[480px]">
               We live with expectation, serve with joy, and invite every
               generation to encounter the living Christ.
             </p>
@@ -672,19 +669,19 @@
                 >
               </div>
               <div class="self-center px-7 py-[35px] lg:px-[45px] lg:py-[55px]">
-                <span class="tag !text-[#f0bdba]"
+                <span class="tag text-[#f0bdba]!"
                   >Sunday message · Faith for today</span
                 >
                 <h3
                   class="font-display tracking-[-0.06em] text-[clamp(2.2rem,6vw,3.8rem)] my-[15px]"
                 >
                   The God who<br /><em
-                    class="!text-[#f2d5d4] italic font-medium"
+                    class="text-[#f2d5d4]! italic font-medium"
                     >meets us.</em
                   >
                 </h3>
                 <p
-                  class="!text-white/[0.68] text-[0.82rem] mb-[22px] max-w-[400px]"
+                  class="text-white/[0.68]! text-[0.82rem] mb-[22px] max-w-[400px]"
                 >
                   A message about finding God in ordinary places, difficult
                   seasons, and unexpected moments.
@@ -810,7 +807,7 @@
                   <h3 class="font-display text-[1.7rem] mb-[10px]">
                     Youth &amp; Young Adults
                   </h3>
-                  <p class="!text-white/[0.73] text-[0.75rem] max-w-[370px]">
+                  <p class="text-white/[0.73]! text-[0.75rem] max-w-[370px]">
                     Honest conversations, strong friendships, and a faith that
                     follows Jesus into real life.
                   </p>
@@ -843,13 +840,13 @@
                 class="reveal card bg-red text-white min-h-[270px] p-7 transition duration-[350ms] hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
               >
                 <span class="block text-[3rem] mb-7 opacity-75">♬</span
-                ><span class="tag !text-blush mb-[17px]"
+                ><span class="tag text-blush! mb-[17px]"
                   >Worship &amp; service</span
                 >
                 <h3 class="font-display text-[1.7rem] mb-[10px]">
                   Choir &amp; Music
                 </h3>
-                <p class="!text-white/[0.74] text-[0.76rem] max-w-[300px]">
+                <p class="text-white/[0.74]! text-[0.76rem] max-w-[300px]">
                   Using our voices, instruments, and gifts to lead the church in
                   worship.
                 </p>
@@ -996,9 +993,9 @@
             <div class="reveal">
               <p class="eyebrow eyebrow-l">Your first Sunday</p>
               <h2 class="h2 text-white text-[clamp(3rem,7vw,5.2rem)]">
-                We would love<br /><em class="!text-blush">to meet you.</em>
+                We would love<br /><em class="text-blush!">to meet you.</em>
               </h2>
-              <p class="!text-white/70 text-[0.86rem] mt-[22px] max-w-[400px]">
+              <p class="text-white/70! text-[0.86rem] mt-[22px] max-w-[400px]">
                 Come as you are. Whether you come alone, with family, or with a
                 friend, our welcome team will be ready for you.
               </p>
@@ -1043,7 +1040,7 @@
                   </div>
                 </div>
               </div>
-              <p class="!text-white/[0.66] text-[0.72rem] mt-[17px]">
+              <p class="text-white/[0.66]! text-[0.72rem] mt-[17px]">
                 ⌖ Maranatha Baptist Church, Ogbomoso<br />Oyo State, Nigeria
               </p>
             </div>
@@ -1085,7 +1082,7 @@
                   “
                 </div>
                 <div>
-                  <p class="!text-navy font-display italic text-[0.89rem]">
+                  <p class="text-navy! font-display italic text-[0.89rem]">
                     Thank you for giving faithfully and helping us serve
                     Ogbomoso with love.
                   </p>
@@ -1269,7 +1266,7 @@
               ></a
             >
             <p
-              class="!text-white/60 font-display text-base my-[21px] max-w-[260px]"
+              class="text-white/60! font-display text-base my-[21px] max-w-[260px]"
             >
               Oasis of Grace. Raising and building people as God’s envoys to the
               nations.
