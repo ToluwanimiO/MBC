@@ -56,13 +56,13 @@
       }
       @layer components {
         .wrap {
-          @apply mx-auto w-[calc(100%-40px)] max-w-[1140px] sm:w-[min(1140px,calc(100%-70px))];
+          @apply mx-auto w-[calc(100%-40px)] max-w-285 sm:w-[min(1140px,calc(100%-70px))];
         }
         .sec {
-          @apply py-[92px] lg:py-[130px];
+          @apply py-23 lg:py-32.5;
         }
         .eyebrow {
-          @apply text-red text-[0.68rem] font-bold tracking-[0.18em] mb-[15px] uppercase;
+          @apply text-red text-[0.68rem] font-bold tracking-[0.18em] mb-3.75 uppercase;
         }
         .eyebrow-l {
           @apply text-[#f4d7d5];
@@ -78,7 +78,7 @@
           @apply font-display;
         }
         .btn {
-          @apply inline-flex items-center justify-center gap-[13px] rounded-full text-[0.74rem] font-bold px-[22px] py-[15px] transition duration-[250ms] hover:-translate-y-[3px];
+          @apply inline-flex items-center justify-center gap-3.25 rounded-full text-[0.74rem] font-bold px-5.5 py-3.75 transition duration-250 hover:-translate-y-0.75;
         }
         .btn-red {
           @apply bg-red text-white shadow-[0_12px_25px_rgba(181,18,27,0.2)] hover:bg-red-dark hover:shadow-[0_18px_35px_rgba(181,18,27,0.3)];
@@ -87,13 +87,13 @@
           @apply bg-navy text-white hover:bg-navy-dark;
         }
         .btn-out {
-          @apply border border-white/55 text-white hover:bg-white/[0.13];
+          @apply border border-white/55 text-white hover:bg-white/13;
         }
         .tlink {
-          @apply inline-flex gap-[10px] text-red text-[0.74rem] font-bold whitespace-nowrap;
+          @apply inline-flex gap-2.5 text-red text-[0.74rem] font-bold whitespace-nowrap;
         }
         .split {
-          @apply flex items-end justify-between mb-[45px];
+          @apply flex items-end justify-between mb-11.25;
         }
         .tag {
           @apply block text-red text-[0.6rem] font-bold tracking-[0.13em] uppercase;
@@ -102,13 +102,13 @@
           @apply rounded-[22px];
         }
         .lbl {
-          @apply block text-ink text-[0.67rem] font-bold mb-[15px];
+          @apply block text-ink text-[0.67rem] font-bold mb-3.75;
         }
         .inp {
-          @apply block w-full bg-cream border border-line rounded-[9px] text-ink text-[0.76rem] mt-[7px] px-[14px] py-[13px] outline-hidden transition focus:border-red focus:shadow-[0_0_0_3px_rgba(181,18,27,0.1)];
+          @apply block w-full bg-cream border border-line rounded-[9px] text-ink text-[0.76rem] mt-1.75 px-3.5 py-3.25 outline-hidden transition focus:border-red focus:shadow-[0_0_0_3px_rgba(181,18,27,0.1)];
         }
         .reveal {
-          @apply opacity-0 translate-y-[26px] transition duration-[800ms];
+          @apply opacity-0 translate-y-6.5 transition duration-800;
         }
         .reveal.visible {
           @apply opacity-100 translate-y-0;
@@ -120,11 +120,11 @@
     <div class="relative">
       <!-- Announcement -->
       <div
-        class="bg-navy-dark text-white text-[0.68rem] min-h-[38px]"
+        class="bg-navy-dark text-white text-[0.68rem] min-h-9.5"
         id="announce"
       >
         <div
-          class="wrap flex items-center justify-center gap-[9px] min-h-[38px] relative"
+          class="wrap flex items-center justify-center gap-2.25 min-h-9.5 relative"
         >
           <span class="text-gold">✦</span>
           <p class="text-white/75">
@@ -148,16 +148,16 @@
       <header
         class="bg-[rgba(255,253,249,0.92)] sticky top-0 z-30 transition-shadow"
       >
-        <div class="wrap flex items-center justify-between h-[83px]">
+        <div class="wrap flex items-center justify-between h-20.75">
           <a
             href="#home"
-            class="inline-flex items-center gap-[10px]"
+            class="inline-flex items-center gap-2.5"
             aria-label="Maranatha Baptist Church home"
           >
             <img
               src="logo.png"
               alt="Maranatha Baptist Church logo"
-              class="h-[50px] w-12 mix-blend-multiply object-contain"
+              class="h-12.5 w-12 mix-blend-multiply object-contain"
             />
             <span>
               <strong
@@ -165,14 +165,14 @@
                 >Maranatha</strong
               >
               <small
-                class="block text-navy text-[0.5rem] font-bold tracking-[0.1em] mt-1 uppercase"
+                class="block text-navy text-[0.5rem] font-bold tracking-widest mt-1 uppercase"
                 >Baptist Church, Ogbomoso</small
               >
             </span>
           </a>
           <nav
             id="mainNav"
-            class="hidden absolute left-0 right-0 top-[83px] bg-cream px-5 py-[18px] gap-[3px] shadow-[0_20px_30px_rgba(18,59,89,0.1)] lg:flex! lg:static lg:bg-transparent lg:p-0 lg:shadow-none lg:items-center lg:gap-px [&>a]:rounded-[10px] [&>a]:text-muted [&>a]:text-[0.78rem] [&>a]:p-3 [&>a]:transition [&>a:hover]:bg-bsoft [&>a:hover]:text-navy lg:[&>a]:px-[10px] lg:[&>a]:py-2"
+            class="hidden absolute left-0 right-0 top-20.75 bg-cream px-5 py-4.5 gap-0.75 shadow-[0_20px_30px_rgba(18,59,89,0.1)] lg:flex! lg:static lg:bg-transparent lg:p-0 lg:shadow-none lg:items-center lg:gap-px [&>a]:rounded-[10px] [&>a]:text-muted [&>a]:text-[0.78rem] [&>a]:p-3 [&>a]:transition [&>a:hover]:bg-bsoft [&>a:hover]:text-navy lg:[&>a]:px-2.5 lg:[&>a]:py-2"
           >
             <a href="#home">Home</a><a href="#about">About</a
             ><a href="#sermons">Sermons</a><a href="#ministries">Ministries</a
@@ -181,18 +181,18 @@
           </nav>
           <a
             href="#visit"
-            class="hidden lg:inline-block bg-red text-white rounded-full text-[0.7rem] font-bold px-[17px] py-3"
-            >Join us Sunday <span class="ml-[7px]">→</span></a
+            class="hidden lg:inline-block bg-red text-white rounded-full text-[0.7rem] font-bold px-4.25 py-3"
+            >Join us Sunday <span class="ml-1.75">→</span></a
           >
           <button
             id="menuToggle"
             type="button"
             aria-label="Toggle navigation"
-            class="lg:hidden flex flex-col gap-[5px] p-[7px] bg-transparent"
+            class="lg:hidden flex flex-col gap-1.25 p-1.75 bg-transparent"
           >
-            <span class="bg-navy h-[2px] w-[23px]"></span
-            ><span class="bg-navy h-[2px] w-[23px]"></span
-            ><span class="bg-navy h-[2px] w-[23px]"></span>
+            <span class="bg-navy h-0.5 w-5.75"></span
+            ><span class="bg-navy h-0.5 w-5.75"></span
+            ><span class="bg-navy h-0.5 w-5.75"></span>
           </button>
         </div>
       </header>
@@ -201,24 +201,24 @@
         <!-- Hero -->
         <section
           id="home"
-          class="relative overflow-hidden isolate min-h-[820px] lg:min-h-[calc(100vh-121px)] bg-[linear-gradient(180deg,#173d59,#b67d61_74%,#4a3027)]"
+          class="relative overflow-hidden isolate min-h-205 lg:min-h-[calc(100vh-121px)] bg-[linear-gradient(180deg,#173d59,#b67d61_74%,#4a3027)]"
         >
           <div
             class="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(6,30,50,0.77),rgba(6,30,50,0.18)_57%,rgba(6,30,50,0.2)),linear-gradient(0deg,rgba(6,30,50,0.62),transparent_55%)]"
           ></div>
           <div
-            class="absolute left-12 right-12 top-[29px] max-sm:left-5 max-sm:right-5 max-sm:top-5 flex justify-between text-[0.56rem] font-bold tracking-[0.16em] uppercase text-white/65 z-[4]"
+            class="absolute left-12 right-12 top-7.25 max-sm:left-5 max-sm:right-5 max-sm:top-5 flex justify-between text-[0.56rem] font-bold tracking-[0.16em] uppercase text-white/65 z-4"
           >
             <span>Ogbomoso · Oyo State · Nigeria</span>
-            <span class="max-sm:hidden flex items-center gap-[9px]"
+            <span class="max-sm:hidden flex items-center gap-2.25"
               ><i
-                class="w-[6px] h-[6px] rounded-full bg-[#8ff3ec] shadow-[0_0_0_5px_rgba(143,243,236,0.16)]"
+                class="w-1.5 h-1.5 rounded-full bg-[#8ff3ec] shadow-[0_0_0_5px_rgba(143,243,236,0.16)]"
               ></i
               >Oasis of Grace</span
             >
           </div>
           <div
-            class="wrap relative z-[3] grid sm:grid-cols-[0.95fr_1.05fr] gap-[35px] items-center min-h-[740px] sm:min-h-[800px] py-[100px]"
+            class="wrap relative z-3 grid sm:grid-cols-[0.95fr_1.05fr] gap-8.75 items-center min-h-185 sm:min-h-200 py-25"
           >
             <div class="reveal">
               <h1
@@ -229,7 +229,7 @@
                 >
               </h1>
               <p
-                class="text-white/[0.77] text-[0.95rem] mt-[23px] mb-[29px] max-w-[470px]"
+                class="text-white/77 text-[0.95rem] mt-5.75 mb-7.25 max-w-117.5"
               >
                 Raising and building people as God’s envoys to the nations.
                 Enter a church family where weary hearts are refreshed, lives
@@ -244,7 +244,7 @@
                 >
               </div>
               <div
-                class="flex items-center gap-3 mt-[60px] pl-4 border-l border-white/30"
+                class="flex items-center gap-3 mt-15 pl-4 border-l border-white/30"
               >
                 <span
                   class="w-2 h-2 rounded-full bg-red shadow-[0_0_0_6px_rgba(181,18,27,0.25)]"
@@ -259,15 +259,15 @@
               </div>
             </div>
             <div
-              class="reveal relative min-h-[330px] sm:min-h-[430px] max-sm:hidden"
+              class="reveal relative min-h-82.5 sm:min-h-107.5 max-sm:hidden"
             >
               <div
-                class="absolute right-[7%] top-[12%] w-[172px] rounded-2xl border border-white/35 bg-white/[0.12] backdrop-blur-[16px] shadow-[0_18px_50px_rgba(0,0,0,0.2)] px-[17px] py-[15px] text-white"
+                class="absolute right-[7%] top-[12%] w-43 rounded-2xl border border-white/35 bg-white/12 backdrop-blur-lg shadow-[0_18px_50px_rgba(0,0,0,0.2)] px-4.25 py-3.75 text-white"
               >
                 <span
                   class="block text-[#8ff3ec] text-[0.56rem] font-bold tracking-[0.14em]"
                   >01</span
-                ><strong class="block font-display text-[1.18rem] my-[5px]"
+                ><strong class="block font-display text-[1.18rem] my-1.25"
                   >Thirst</strong
                 ><small
                   class="block text-white/70 text-[0.58rem] leading-[1.35]"
@@ -275,12 +275,12 @@
                 >
               </div>
               <div
-                class="absolute left-[2%] top-[42%] w-[172px] rounded-2xl border border-white/35 bg-white/[0.12] backdrop-blur-[16px] shadow-[0_18px_50px_rgba(0,0,0,0.2)] px-[17px] py-[15px] text-white"
+                class="absolute left-[2%] top-[42%] w-43 rounded-2xl border border-white/35 bg-white/12 backdrop-blur-lg shadow-[0_18px_50px_rgba(0,0,0,0.2)] px-4.25 py-3.75 text-white"
               >
                 <span
                   class="block text-[#8ff3ec] text-[0.56rem] font-bold tracking-[0.14em]"
                   >02</span
-                ><strong class="block font-display text-[1.18rem] my-[5px]"
+                ><strong class="block font-display text-[1.18rem] my-1.25"
                   >Encounter</strong
                 ><small
                   class="block text-white/70 text-[0.58rem] leading-[1.35]"
@@ -288,12 +288,12 @@
                 >
               </div>
               <div
-                class="absolute right-[14%] bottom-[9%] w-[172px] rounded-2xl border border-white/35 bg-white/[0.12] backdrop-blur-[16px] shadow-[0_18px_50px_rgba(0,0,0,0.2)] px-[17px] py-[15px] text-white"
+                class="absolute right-[14%] bottom-[9%] w-43 rounded-2xl border border-white/35 bg-white/12 backdrop-blur-lg shadow-[0_18px_50px_rgba(0,0,0,0.2)] px-4.25 py-3.75 text-white"
               >
                 <span
                   class="block text-[#8ff3ec] text-[0.56rem] font-bold tracking-[0.14em]"
                   >03</span
-                ><strong class="block font-display text-[1.18rem] my-[5px]"
+                ><strong class="block font-display text-[1.18rem] my-1.25"
                   >Transformation</strong
                 ><small
                   class="block text-white/70 text-[0.58rem] leading-[1.35]"
@@ -309,26 +309,26 @@
           class="sec max-sm:pt-20 bg-[linear-gradient(90deg,rgba(255,253,249,0.95),rgba(217,244,241,0.7))]"
         >
           <div
-            class="wrap grid gap-[35px] items-center sm:grid-cols-[1fr_0.7fr]"
+            class="wrap grid gap-8.75 items-center sm:grid-cols-[1fr_0.7fr]"
           >
-            <div class="reveal max-w-[670px]">
+            <div class="reveal max-w-167.5">
               <p class="eyebrow">A journey of grace</p>
               <h2 class="h2">From dry places<br />to <em>living water.</em></h2>
-              <p class="text-[0.88rem] mt-[22px] max-w-[480px]">
+              <p class="text-[0.88rem] mt-5.5 max-w-120">
                 There are seasons when life feels like a desert. At Maranatha,
                 we believe God still brings streams into dry places. His grace
                 refreshes, His Word strengthens, and His people walk with us.
               </p>
             </div>
             <div
-              class="reveal relative overflow-hidden bg-navy rounded-[22px] shadow-[0_24px_50px_rgba(18,59,89,0.18)] text-white min-h-[230px] p-[27px]"
+              class="reveal relative overflow-hidden bg-navy rounded-[22px] shadow-[0_24px_50px_rgba(18,59,89,0.18)] text-white min-h-57.5 p-6.75"
             >
               <span class="block text-[#8ff3ec] text-[2rem]">⌁</span>
-              <span class="block text-white/[0.48] text-[0.6rem] mt-6">01</span>
-              <strong class="block font-display text-[1.9rem] mt-1 mb-[7px]"
+              <span class="block text-white/48 text-[0.6rem] mt-6">01</span>
+              <strong class="block font-display text-[1.9rem] mt-1 mb-1.75"
                 >Come thirsty.</strong
               >
-              <p class="text-white/[0.62] text-[0.72rem] max-w-[220px]">
+              <p class="text-white/62 text-[0.72rem] max-w-55">
                 There is grace for today and hope for tomorrow.
               </p>
             </div>
@@ -338,109 +338,109 @@
         <!-- Journey -->
         <section id="about" class="sec relative overflow-hidden bg-cream">
           <div
-            class="absolute -right-[180px] -top-[100px] w-[380px] h-[380px] rounded-full bg-bsoft opacity-[0.36]"
+            class="absolute -right-45 -top-25 w-95 h-95 rounded-full bg-bsoft opacity-[0.36]"
           ></div>
           <div class="wrap relative">
-            <div class="reveal max-w-[700px] relative">
+            <div class="reveal max-w-175 relative">
               <p class="eyebrow">The Maranatha journey</p>
               <h2 class="h2">
                 Grace is not<br />a place to rest.<br /><em
                   >It is a place to grow.</em
                 >
               </h2>
-              <p class="text-[0.86rem] mt-[22px] max-w-[450px]">
+              <p class="text-[0.86rem] mt-5.5 max-w-112.5">
                 At Maranatha, people are welcomed by grace, raised through
                 discipleship, built through community, and sent with purpose.
               </p>
             </div>
-            <div class="grid gap-[22px] mt-[60px] sm:grid-cols-2">
+            <div class="grid gap-5.5 mt-15 sm:grid-cols-2">
               <article
-                class="reveal flex sm:flex-col items-center sm:items-start gap-[22px]"
+                class="reveal flex sm:flex-col items-center sm:items-start gap-5.5"
               >
                 <div
-                  class="shrink-0 w-[86px] h-[86px] rounded-full border-8 border-cream bg-red text-white flex flex-col items-center justify-center shadow-[0_9px_25px_rgba(18,59,89,0.15)]"
+                  class="shrink-0 w-21.5 h-21.5 rounded-full border-8 border-cream bg-red text-white flex flex-col items-center justify-center shadow-[0_9px_25px_rgba(18,59,89,0.15)]"
                 >
                   <span class="text-[0.55rem] opacity-75">01</span
                   ><strong class="font-display text-[0.9rem]">Oasis</strong>
                 </div>
-                <div class="sm:pl-[11px]">
+                <div class="sm:pl-2.75">
                   <span
                     class="text-red text-[0.6rem] font-bold tracking-[0.12em] uppercase"
                     >Come and receive</span
                   >
-                  <h3 class="font-display text-[1.45rem] mt-[5px] mb-2">
+                  <h3 class="font-display text-[1.45rem] mt-1.25 mb-2">
                     A place of refreshment
                   </h3>
-                  <p class="text-[0.74rem] max-w-[410px]">
+                  <p class="text-[0.74rem] max-w-102.5">
                     In God’s presence, weary hearts find rest, hope, and a safe
                     place to begin again.
                   </p>
                 </div>
               </article>
               <article
-                class="reveal flex sm:flex-col items-center sm:items-start gap-[22px]"
+                class="reveal flex sm:flex-col items-center sm:items-start gap-5.5"
               >
                 <div
-                  class="shrink-0 w-[86px] h-[86px] rounded-full border-8 border-cream bg-navy text-white flex flex-col items-center justify-center shadow-[0_9px_25px_rgba(18,59,89,0.15)]"
+                  class="shrink-0 w-21.5 h-21.5 rounded-full border-8 border-cream bg-navy text-white flex flex-col items-center justify-center shadow-[0_9px_25px_rgba(18,59,89,0.15)]"
                 >
                   <span class="text-[0.55rem] opacity-75">02</span
                   ><strong class="font-display text-[0.9rem]">Raised</strong>
                 </div>
-                <div class="sm:pl-[11px]">
+                <div class="sm:pl-2.75">
                   <span
                     class="text-red text-[0.6rem] font-bold tracking-[0.12em] uppercase"
                     >Grow in Christ</span
                   >
-                  <h3 class="font-display text-[1.45rem] mt-[5px] mb-2">
+                  <h3 class="font-display text-[1.45rem] mt-1.25 mb-2">
                     A people becoming
                   </h3>
-                  <p class="text-[0.74rem] max-w-[410px]">
+                  <p class="text-[0.74rem] max-w-102.5">
                     Through biblical teaching, prayer, worship, and
                     discipleship, we grow into who God has called us to be.
                   </p>
                 </div>
               </article>
               <article
-                class="reveal flex sm:flex-col items-center sm:items-start gap-[22px]"
+                class="reveal flex sm:flex-col items-center sm:items-start gap-5.5"
               >
                 <div
-                  class="shrink-0 w-[86px] h-[86px] rounded-full border-8 border-cream bg-gold text-navy flex flex-col items-center justify-center shadow-[0_9px_25px_rgba(18,59,89,0.15)]"
+                  class="shrink-0 w-21.5 h-21.5 rounded-full border-8 border-cream bg-gold text-navy flex flex-col items-center justify-center shadow-[0_9px_25px_rgba(18,59,89,0.15)]"
                 >
                   <span class="text-[0.55rem] opacity-75">03</span
                   ><strong class="font-display text-[0.9rem]">Built</strong>
                 </div>
-                <div class="sm:pl-[11px]">
+                <div class="sm:pl-2.75">
                   <span
                     class="text-red text-[0.6rem] font-bold tracking-[0.12em] uppercase"
                     >Stand strong</span
                   >
-                  <h3 class="font-display text-[1.45rem] mt-[5px] mb-2">
+                  <h3 class="font-display text-[1.45rem] mt-1.25 mb-2">
                     A faith with foundations
                   </h3>
-                  <p class="text-[0.74rem] max-w-[410px]">
+                  <p class="text-[0.74rem] max-w-102.5">
                     We build lives, families, leaders, and communities on the
                     truth of Scripture and the love of Christ.
                   </p>
                 </div>
               </article>
               <article
-                class="reveal flex sm:flex-col items-center sm:items-start gap-[22px]"
+                class="reveal flex sm:flex-col items-center sm:items-start gap-5.5"
               >
                 <div
-                  class="shrink-0 w-[86px] h-[86px] rounded-full border-8 border-cream bg-navy-dark text-white flex flex-col items-center justify-center shadow-[0_9px_25px_rgba(18,59,89,0.15)]"
+                  class="shrink-0 w-21.5 h-21.5 rounded-full border-8 border-cream bg-navy-dark text-white flex flex-col items-center justify-center shadow-[0_9px_25px_rgba(18,59,89,0.15)]"
                 >
                   <span class="text-[0.55rem] opacity-75">04</span
                   ><strong class="font-display text-[0.9rem]">Sent</strong>
                 </div>
-                <div class="sm:pl-[11px]">
+                <div class="sm:pl-2.75">
                   <span
                     class="text-red text-[0.6rem] font-bold tracking-[0.12em] uppercase"
                     >Go with purpose</span
                   >
-                  <h3 class="font-display text-[1.45rem] mt-[5px] mb-2">
+                  <h3 class="font-display text-[1.45rem] mt-1.25 mb-2">
                     God’s envoys to the nations
                   </h3>
-                  <p class="text-[0.74rem] max-w-[410px]">
+                  <p class="text-[0.74rem] max-w-102.5">
                     We carry the gospel beyond the church walls into Ogbomoso,
                     Nigeria, Africa, and the nations.
                   </p>
@@ -456,7 +456,7 @@
           class="sec relative overflow-hidden text-white bg-[radial-gradient(circle_at_75%_20%,rgba(181,18,27,0.22),transparent_25%),linear-gradient(135deg,#08263d,#123b59)]"
         >
           <div
-            class="wrap relative grid gap-[45px] items-center sm:grid-cols-2"
+            class="wrap relative grid gap-11.25 items-center sm:grid-cols-2"
           >
             <div class="reveal">
               <p class="eyebrow eyebrow-l">The greatest invitation</p>
@@ -465,77 +465,77 @@
                   >It is received.</em
                 >
               </h2>
-              <p class="text-white/70! text-[0.86rem] mt-[23px] max-w-[440px]">
+              <p class="text-white/70! text-[0.86rem] mt-5.75 max-w-110">
                 God loves you deeply. Through Jesus Christ, you can be forgiven,
                 restored, made new, and brought into the family of God.
               </p>
               <div
-                class="border-l-2 border-red mt-[31px] max-w-[450px] pl-[17px]"
+                class="border-l-2 border-red mt-7.75 max-w-112.5 pl-4.25"
               >
                 <p
-                  class="text-white/[0.86]! font-display italic text-[1.05rem] leading-[1.35]"
+                  class="text-white/86! font-display italic text-[1.05rem] leading-[1.35]"
                 >
                   “If anyone is in Christ, the new creation has come: the old
                   has gone, the new is here!”
                 </p>
                 <small
-                  class="block text-blush text-[0.61rem] font-bold tracking-[0.12em] mt-[10px] uppercase"
+                  class="block text-blush text-[0.61rem] font-bold tracking-[0.12em] mt-2.5 uppercase"
                   >2 Corinthians 5:17</small
                 >
               </div>
             </div>
             <div class="reveal bg-white/95 card text-ink p-7">
-              <div class="flex items-center gap-[13px] mb-[25px]">
+              <div class="flex items-center gap-3.25 mb-6.25">
                 <span
-                  class="w-[42px] h-[42px] rounded-full bg-red-soft text-red flex items-center justify-center"
+                  class="w-10.5 h-10.5 rounded-full bg-red-soft text-red flex items-center justify-center"
                   >✚</span
                 ><span class="text-navy font-display text-[1.35rem]"
                   >A simple response</span
                 >
               </div>
-              <div class="grid gap-[17px]">
-                <article class="flex gap-[13px]">
-                  <span class="text-red text-[0.62rem] font-bold pt-[3px]"
+              <div class="grid gap-4.25">
+                <article class="flex gap-3.25">
+                  <span class="text-red text-[0.62rem] font-bold pt-0.75"
                     >01</span
                   >
                   <div>
                     <h3 class="font-display text-[1.18rem]">Recognise</h3>
-                    <p class="text-[0.7rem] mt-[3px]">
+                    <p class="text-[0.7rem] mt-0.75">
                       Acknowledge your need for God and your separation from
                       Him.
                     </p>
                   </div>
                 </article>
-                <article class="flex gap-[13px]">
-                  <span class="text-red text-[0.62rem] font-bold pt-[3px]"
+                <article class="flex gap-3.25">
+                  <span class="text-red text-[0.62rem] font-bold pt-0.75"
                     >02</span
                   >
                   <div>
                     <h3 class="font-display text-[1.18rem]">Believe</h3>
-                    <p class="text-[0.7rem] mt-[3px]">
+                    <p class="text-[0.7rem] mt-0.75">
                       Believe that Jesus died for your sins and rose again.
                     </p>
                   </div>
                 </article>
-                <article class="flex gap-[13px]">
-                  <span class="text-red text-[0.62rem] font-bold pt-[3px]"
+                <article class="flex gap-3.25">
+                  <span class="text-red text-[0.62rem] font-bold pt-0.75"
                     >03</span
                   >
                   <div>
                     <h3 class="font-display text-[1.18rem]">Receive</h3>
-                    <p class="text-[0.7rem] mt-[3px]">
+                    <p class="text-[0.7rem] mt-0.75">
                       Receive God’s grace and trust Jesus as your Lord and
                       Saviour.
                     </p>
                   </div>
                 </article>
-                <article class="flex gap-[13px]">
-                  <span class="text-red text-[0.62rem] font-bold pt-[3px]"
+                <article class="flex gap-3.25">
+                  <span class="text-red text-[0.62rem] font-bold pt-0.75"
                     >04</span
                   >
                   <div>
                     <h3 class="font-display text-[1.18rem]">Respond</h3>
-                    <p class="text-[0.7rem] mt-[3px]">
+                    <p class="text-[0.7rem] mt-0.75">
                       Begin walking with Christ in faith, community, and
                       obedience.
                     </p>
@@ -545,7 +545,7 @@
               <button
                 id="salvationButton"
                 type="button"
-                class="btn btn-red w-full mt-[27px]"
+                class="btn btn-red w-full mt-6.75"
               >
                 I want to follow Jesus <span>→</span>
               </button>
@@ -555,13 +555,13 @@
 
         <!-- Welcome -->
         <section class="sec bg-sand">
-          <div class="wrap grid gap-[50px] sm:grid-cols-2">
+          <div class="wrap grid gap-12.5 sm:grid-cols-2">
             <div class="reveal">
               <p class="eyebrow">You are welcome here</p>
-              <h2 class="h2 mb-[23px]">
+              <h2 class="h2 mb-5.75">
                 A church family<br />with <em>open arms.</em>
               </h2>
-              <p class="text-[0.9rem] mb-6 max-w-[410px]">
+              <p class="text-[0.9rem] mb-6 max-w-102.5">
                 Whether you are searching for a church, returning to faith, or
                 looking for a community to grow with, there is a place for you
                 at Maranatha.
@@ -571,36 +571,36 @@
               >
             </div>
             <div class="reveal grid grid-cols-2 gap-3">
-              <article class="card bg-red text-white min-h-[160px] p-[22px]">
-                <span class="block text-[1.6rem] mb-[14px]">✚</span
+              <article class="card bg-red text-white min-h-40 p-5.5">
+                <span class="block text-[1.6rem] mb-3.5">✚</span
                 ><strong class="block font-display text-[1.27rem]"
                   >Christ-centred</strong
                 >
-                <p class="text-white/70! text-[0.7rem] mt-[7px]">
+                <p class="text-white/70! text-[0.7rem] mt-1.75">
                   Everything we do points back to Jesus.
                 </p>
               </article>
-              <article class="card bg-bsoft text-navy min-h-[160px] p-[22px]">
-                <span class="block text-[1.6rem] mb-[14px]">⌁</span
+              <article class="card bg-bsoft text-navy min-h-40 p-5.5">
+                <span class="block text-[1.6rem] mb-3.5">⌁</span
                 ><strong class="block font-display text-[1.27rem]"
                   >Word-rooted</strong
                 >
-                <p class="text-[#5e7480]! text-[0.7rem] mt-[7px]">
+                <p class="text-[#5e7480]! text-[0.7rem] mt-1.75">
                   We believe Scripture shapes everyday life.
                 </p>
               </article>
               <article
-                class="card col-span-2 min-h-[220px] overflow-hidden relative group"
+                class="card col-span-2 min-h-55 overflow-hidden relative group"
               >
                 <img
-                  class="absolute inset-0 w-full h-full transition duration-[600ms] group-hover:scale-[1.08]"
+                  class="absolute inset-0 w-full h-full transition duration-600 group-hover:scale-[1.08]"
                   src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=85"
                   alt="Friends enjoying community together"
                 />
                 <div
                   class="absolute inset-0 bg-[linear-gradient(transparent,rgba(8,38,61,0.85))]"
                 ></div>
-                <div class="absolute bottom-5 left-5 z-[1] text-white">
+                <div class="absolute bottom-5 left-5 z-1 text-white">
                   <strong class="text-[1.35rem]">Life together</strong>
                   <p class="text-white/70! text-[0.7rem]">
                     Faith grows in community.
@@ -612,20 +612,20 @@
         </section>
 
         <!-- Statement -->
-        <section class="relative overflow-hidden bg-red text-white py-[105px]">
-          <div class="wrap reveal relative z-[1] max-w-[800px] text-center">
+        <section class="relative overflow-hidden bg-red text-white py-26.25">
+          <div class="wrap reveal relative z-1 max-w-200 text-center">
             <p class="eyebrow eyebrow-l">Our declaration</p>
             <blockquote
               class="font-display text-[clamp(2.2rem,6vw,4.4rem)] tracking-[-0.06em] leading-[1.05] my-5"
             >
               “Maranatha — our Lord, come.”
             </blockquote>
-            <p class="text-white/[0.78]! text-[0.87rem] mx-auto max-w-[480px]">
+            <p class="text-white/78! text-[0.87rem] mx-auto max-w-120">
               We live with expectation, serve with joy, and invite every
               generation to encounter the living Christ.
             </p>
             <span
-              class="block text-blush text-[0.68rem] font-bold tracking-[0.15em] mt-[22px] uppercase"
+              class="block text-blush text-[0.68rem] font-bold tracking-[0.15em] mt-5.5 uppercase"
               >1 Corinthians 16:22</span
             >
           </div>
@@ -647,7 +647,7 @@
               class="reveal group grid lg:grid-cols-[1.25fr_0.75fr] bg-navy card text-white overflow-hidden"
             >
               <div
-                class="relative overflow-hidden min-h-[290px] lg:min-h-[470px]"
+                class="relative overflow-hidden min-h-72.5 lg:min-h-117.5"
               >
                 <img
                   class="w-full h-full transition duration-700 group-hover:scale-[1.06]"
@@ -659,21 +659,21 @@
                 ></div>
                 <button
                   type="button"
-                  class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[70px] h-[70px] rounded-full bg-red text-white flex items-center justify-center z-[2] transition hover:scale-[1.12]"
+                  class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-17.5 h-17.5 rounded-full bg-red text-white flex items-center justify-center z-2 transition hover:scale-[1.12]"
                 >
                   <span class="ml-1">▶</span>
                 </button>
                 <span
-                  class="absolute bottom-[15px] right-[15px] z-[2] bg-black/[0.58] rounded text-[0.62rem] px-[7px] py-1"
+                  class="absolute bottom-3.75 right-3.75 z-2 bg-black/[0.58] rounded text-[0.62rem] px-1.75 py-1"
                   >42:18</span
                 >
               </div>
-              <div class="self-center px-7 py-[35px] lg:px-[45px] lg:py-[55px]">
+              <div class="self-center px-7 py-8.75 lg:px-11.25 lg:py-13.75">
                 <span class="tag text-[#f0bdba]!"
                   >Sunday message · Faith for today</span
                 >
                 <h3
-                  class="font-display tracking-[-0.06em] text-[clamp(2.2rem,6vw,3.8rem)] my-[15px]"
+                  class="font-display tracking-[-0.06em] text-[clamp(2.2rem,6vw,3.8rem)] my-3.75"
                 >
                   The God who<br /><em
                     class="text-[#f2d5d4]! italic font-medium"
@@ -681,21 +681,21 @@
                   >
                 </h3>
                 <p
-                  class="text-white/[0.68]! text-[0.82rem] mb-[22px] max-w-[400px]"
+                  class="text-white/68! text-[0.82rem] mb-5.5 max-w-100"
                 >
                   A message about finding God in ordinary places, difficult
                   seasons, and unexpected moments.
                 </p>
-                <div class="flex items-center gap-[10px] mb-[23px]">
+                <div class="flex items-center gap-2.5 mb-5.75">
                   <div
-                    class="w-[34px] h-[34px] rounded-full bg-red-soft text-red text-[0.62rem] font-bold flex items-center justify-center"
+                    class="w-8.5 h-8.5 rounded-full bg-red-soft text-red text-[0.62rem] font-bold flex items-center justify-center"
                   >
                     MB
                   </div>
                   <div>
                     <strong class="block text-white text-[0.66rem]"
                       >Pastor, Maranatha Baptist Church</strong
-                    ><span class="block text-white/[0.53] text-[0.66rem]"
+                    ><span class="block text-white/53 text-[0.66rem]"
                       >Sunday worship service</span
                     >
                   </div>
@@ -719,55 +719,55 @@
         <!-- Beliefs -->
         <section id="beliefs" class="sec bg-sand">
           <div class="wrap">
-            <div class="reveal mb-[42px]">
+            <div class="reveal mb-10.5">
               <p class="eyebrow">What guides us</p>
               <h2 class="h2">Rooted in truth.<br /><em>Alive in love.</em></h2>
             </div>
-            <div class="grid gap-[15px] sm:grid-cols-3">
+            <div class="grid gap-3.75 sm:grid-cols-3">
               <article
-                class="reveal bg-white card border-t-[3px] border-red min-h-[285px] p-[26px] transition duration-[350ms] hover:-translate-y-[9px] hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
+                class="reveal bg-white card border-t-[3px] border-red min-h-71.25 p-6.5 transition duration-350 hover:-translate-y-2.25 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
               >
                 <span
-                  class="text-[#707277] text-[0.65rem] font-bold tracking-[0.1em]"
+                  class="text-[#707277] text-[0.65rem] font-bold tracking-widest"
                   >01</span
                 >
-                <div class="text-red text-[2.1rem] mt-[31px] mb-[18px]">✚</div>
-                <h3 class="font-display text-[1.5rem] mb-[10px]">
+                <div class="text-red text-[2.1rem] mt-7.75 mb-4.5">✚</div>
+                <h3 class="font-display text-[1.5rem] mb-2.5">
                   Jesus is central
                 </h3>
-                <p class="text-[0.76rem] max-w-[280px]">
+                <p class="text-[0.76rem] max-w-70">
                   We believe salvation is found through grace and faith in Jesus
                   Christ.
                 </p>
               </article>
               <article
-                class="reveal bg-white card border-t-[3px] border-navy min-h-[285px] p-[26px] transition duration-[350ms] hover:-translate-y-[9px] hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
+                class="reveal bg-white card border-t-[3px] border-navy min-h-71.25 p-6.5 transition duration-350 hover:-translate-y-2.25 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
               >
                 <span
-                  class="text-[#707277] text-[0.65rem] font-bold tracking-[0.1em]"
+                  class="text-[#707277] text-[0.65rem] font-bold tracking-widest"
                   >02</span
                 >
-                <div class="text-navy text-[2.1rem] mt-[31px] mb-[18px]">⌁</div>
-                <h3 class="font-display text-[1.5rem] mb-[10px]">
+                <div class="text-navy text-[2.1rem] mt-7.75 mb-4.5">⌁</div>
+                <h3 class="font-display text-[1.5rem] mb-2.5">
                   Scripture is our foundation
                 </h3>
-                <p class="text-[0.76rem] max-w-[280px]">
+                <p class="text-[0.76rem] max-w-70">
                   We trust God’s Word as our guide for faith, character, and
                   daily living.
                 </p>
               </article>
               <article
-                class="reveal bg-white card border-t-[3px] border-gold min-h-[285px] p-[26px] transition duration-[350ms] hover:-translate-y-[9px] hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
+                class="reveal bg-white card border-t-[3px] border-gold min-h-71.25 p-6.5 transition duration-350 hover:-translate-y-2.25 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
               >
                 <span
-                  class="text-[#707277] text-[0.65rem] font-bold tracking-[0.1em]"
+                  class="text-[#707277] text-[0.65rem] font-bold tracking-widest"
                   >03</span
                 >
-                <div class="text-gold text-[2.1rem] mt-[31px] mb-[18px]">◌</div>
-                <h3 class="font-display text-[1.5rem] mb-[10px]">
+                <div class="text-gold text-[2.1rem] mt-7.75 mb-4.5">◌</div>
+                <h3 class="font-display text-[1.5rem] mb-2.5">
                   People matter deeply
                 </h3>
-                <p class="text-[0.76rem] max-w-[280px]">
+                <p class="text-[0.76rem] max-w-70">
                   We are called to welcome, disciple, serve, and love our
                   neighbours well.
                 </p>
@@ -790,9 +790,9 @@
                 >Join a ministry <span>→</span></a
               >
             </div>
-            <div class="grid gap-[15px] sm:grid-cols-[1.2fr_1fr]">
+            <div class="grid gap-3.75 sm:grid-cols-[1.2fr_1fr]">
               <article
-                class="reveal group card relative overflow-hidden text-white min-h-[400px] lg:min-h-[500px] sm:row-span-2 transition duration-[350ms] hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
+                class="reveal group card relative overflow-hidden text-white min-h-100 lg:min-h-125 sm:row-span-2 transition duration-350 hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
               >
                 <img
                   class="absolute inset-0 w-full h-full transition duration-700 group-hover:scale-[1.07]"
@@ -802,74 +802,74 @@
                 <div
                   class="absolute inset-0 bg-[linear-gradient(transparent_22%,rgba(8,38,61,0.94))]"
                 ></div>
-                <div class="absolute bottom-7 left-7 right-7 z-[1]">
+                <div class="absolute bottom-7 left-7 right-7 z-1">
                   <span class="block text-blush text-[1.6rem] mb-3">☀</span>
-                  <h3 class="font-display text-[1.7rem] mb-[10px]">
+                  <h3 class="font-display text-[1.7rem] mb-2.5">
                     Youth &amp; Young Adults
                   </h3>
-                  <p class="text-white/[0.73]! text-[0.75rem] max-w-[370px]">
+                  <p class="text-white/73! text-[0.75rem] max-w-92.5">
                     Honest conversations, strong friendships, and a faith that
                     follows Jesus into real life.
                   </p>
                   <a
-                    class="inline-block text-blush text-[0.7rem] font-bold mt-[18px]"
+                    class="inline-block text-blush text-[0.7rem] font-bold mt-4.5"
                     href="#contact"
                     >Get connected →</a
                   >
                 </div>
               </article>
               <article
-                class="reveal card bg-bsoft text-navy min-h-[270px] p-7 transition duration-[350ms] hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
+                class="reveal card bg-bsoft text-navy min-h-67.5 p-7 transition duration-350 hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
               >
                 <span class="block text-[3rem] mb-7 opacity-75">◌</span
-                ><span class="tag mb-[17px]">For every family</span>
-                <h3 class="font-display text-[1.7rem] mb-[10px]">
+                ><span class="tag mb-4.25">For every family</span>
+                <h3 class="font-display text-[1.7rem] mb-2.5">
                   Children’s Church
                 </h3>
-                <p class="text-[0.76rem] max-w-[300px]">
+                <p class="text-[0.76rem] max-w-75">
                   Helping children discover God’s love in a safe, joyful, and
                   age-appropriate environment.
                 </p>
                 <a
-                  class="inline-block text-red text-[0.7rem] font-bold mt-[18px]"
+                  class="inline-block text-red text-[0.7rem] font-bold mt-4.5"
                   href="#visit"
                   >Learn more →</a
                 >
               </article>
               <article
-                class="reveal card bg-red text-white min-h-[270px] p-7 transition duration-[350ms] hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
+                class="reveal card bg-red text-white min-h-67.5 p-7 transition duration-350 hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
               >
                 <span class="block text-[3rem] mb-7 opacity-75">♬</span
-                ><span class="tag text-blush! mb-[17px]"
+                ><span class="tag text-blush! mb-4.25"
                   >Worship &amp; service</span
                 >
-                <h3 class="font-display text-[1.7rem] mb-[10px]">
+                <h3 class="font-display text-[1.7rem] mb-2.5">
                   Choir &amp; Music
                 </h3>
-                <p class="text-white/[0.74]! text-[0.76rem] max-w-[300px]">
+                <p class="text-white/74! text-[0.76rem] max-w-75">
                   Using our voices, instruments, and gifts to lead the church in
                   worship.
                 </p>
                 <a
-                  class="inline-block text-blush text-[0.7rem] font-bold mt-[18px]"
+                  class="inline-block text-blush text-[0.7rem] font-bold mt-4.5"
                   href="#contact"
                   >Get involved →</a
                 >
               </article>
               <article
-                class="reveal card bg-white text-navy border border-line min-h-[270px] p-7 sm:col-start-2 transition duration-[350ms] hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
+                class="reveal card bg-white text-navy border border-line min-h-67.5 p-7 sm:col-start-2 transition duration-350 hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
               >
                 <span class="block text-[3rem] mb-7 opacity-75">♡</span
-                ><span class="tag mb-[17px]">Prayer &amp; mission</span>
-                <h3 class="font-display text-[1.7rem] mb-[10px]">
+                ><span class="tag mb-4.25">Prayer &amp; mission</span>
+                <h3 class="font-display text-[1.7rem] mb-2.5">
                   Evangelism &amp; Outreach
                 </h3>
-                <p class="text-[0.76rem] max-w-[300px]">
+                <p class="text-[0.76rem] max-w-75">
                   Taking the hope of Christ beyond the church walls and into our
                   communities.
                 </p>
                 <a
-                  class="inline-block text-red text-[0.7rem] font-bold mt-[18px]"
+                  class="inline-block text-red text-[0.7rem] font-bold mt-4.5"
                   href="#contact"
                   >Serve with us →</a
                 >
@@ -888,12 +888,12 @@
               </div>
               <a class="tlink" href="#events">View all events <span>→</span></a>
             </div>
-            <div class="grid gap-3 lg:gap-[15px]">
+            <div class="grid gap-3 lg:gap-3.75">
               <article
-                class="reveal group bg-white card grid grid-cols-[70px_1fr_auto] lg:grid-cols-[90px_1fr_auto] items-center gap-[18px] p-5 lg:px-[25px] lg:py-[22px] transition duration-300 hover:translate-x-[5px] hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
+                class="reveal group bg-white card grid grid-cols-[70px_1fr_auto] lg:grid-cols-[90px_1fr_auto] items-center gap-4.5 p-5 lg:px-6.25 lg:py-5.5 transition duration-300 hover:translate-x-1.25 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
               >
                 <div
-                  class="flex flex-col items-center justify-center text-center rounded-xl min-h-[72px] lg:min-h-[82px] bg-red-soft text-red"
+                  class="flex flex-col items-center justify-center text-center rounded-xl min-h-18 lg:min-h-20.5 bg-red-soft text-red"
                 >
                   <strong class="font-display text-[1.7rem] leading-none"
                     >21</strong
@@ -903,10 +903,10 @@
                 </div>
                 <div>
                   <span class="tag">Church-wide</span>
-                  <h3 class="font-display text-[1.35rem] mt-[5px] mb-[7px]">
+                  <h3 class="font-display text-[1.35rem] mt-1.25 mb-1.75">
                     Family Thanksgiving Service
                   </h3>
-                  <p class="text-[0.73rem] leading-[1.45] mb-[7px]">
+                  <p class="text-[0.73rem] leading-[1.45] mb-1.75">
                     A joyful Sunday of worship, testimonies, thanksgiving, and
                     fellowship.
                   </p>
@@ -916,15 +916,15 @@
                 </div>
                 <a
                   href="#visit"
-                  class="w-[31px] h-[31px] rounded-full border border-line text-red flex items-center justify-center transition group-hover:bg-red group-hover:border-red group-hover:text-white"
+                  class="w-7.75 h-7.75 rounded-full border border-line text-red flex items-center justify-center transition group-hover:bg-red group-hover:border-red group-hover:text-white"
                   >→</a
                 >
               </article>
               <article
-                class="reveal group bg-white card grid grid-cols-[70px_1fr_auto] lg:grid-cols-[90px_1fr_auto] items-center gap-[18px] p-5 lg:px-[25px] lg:py-[22px] transition duration-300 hover:translate-x-[5px] hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
+                class="reveal group bg-white card grid grid-cols-[70px_1fr_auto] lg:grid-cols-[90px_1fr_auto] items-center gap-4.5 p-5 lg:px-6.25 lg:py-5.5 transition duration-300 hover:translate-x-1.25 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
               >
                 <div
-                  class="flex flex-col items-center justify-center text-center rounded-xl min-h-[72px] lg:min-h-[82px] bg-bsoft text-navy"
+                  class="flex flex-col items-center justify-center text-center rounded-xl min-h-18 lg:min-h-20.5 bg-bsoft text-navy"
                 >
                   <strong class="font-display text-[1.7rem] leading-none"
                     >27</strong
@@ -934,10 +934,10 @@
                 </div>
                 <div>
                   <span class="tag">Prayer</span>
-                  <h3 class="font-display text-[1.35rem] mt-[5px] mb-[7px]">
+                  <h3 class="font-display text-[1.35rem] mt-1.25 mb-1.75">
                     Night of Encounter
                   </h3>
-                  <p class="text-[0.73rem] leading-[1.45] mb-[7px]">
+                  <p class="text-[0.73rem] leading-[1.45] mb-1.75">
                     An evening of prayer, worship, and seeking God together.
                   </p>
                   <small class="text-muted text-[0.6rem]"
@@ -946,15 +946,15 @@
                 </div>
                 <a
                   href="#visit"
-                  class="w-[31px] h-[31px] rounded-full border border-line text-red flex items-center justify-center transition group-hover:bg-red group-hover:border-red group-hover:text-white"
+                  class="w-7.75 h-7.75 rounded-full border border-line text-red flex items-center justify-center transition group-hover:bg-red group-hover:border-red group-hover:text-white"
                   >→</a
                 >
               </article>
               <article
-                class="reveal group bg-white card grid grid-cols-[70px_1fr_auto] lg:grid-cols-[90px_1fr_auto] items-center gap-[18px] p-5 lg:px-[25px] lg:py-[22px] transition duration-300 hover:translate-x-[5px] hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
+                class="reveal group bg-white card grid grid-cols-[70px_1fr_auto] lg:grid-cols-[90px_1fr_auto] items-center gap-4.5 p-5 lg:px-6.25 lg:py-5.5 transition duration-300 hover:translate-x-1.25 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
               >
                 <div
-                  class="flex flex-col items-center justify-center text-center rounded-xl min-h-[72px] lg:min-h-[82px] bg-gsoft text-[#846728]"
+                  class="flex flex-col items-center justify-center text-center rounded-xl min-h-18 lg:min-h-20.5 bg-gsoft text-[#846728]"
                 >
                   <strong class="font-display text-[1.7rem] leading-none"
                     >04</strong
@@ -964,10 +964,10 @@
                 </div>
                 <div>
                   <span class="tag">Growth</span>
-                  <h3 class="font-display text-[1.35rem] mt-[5px] mb-[7px]">
+                  <h3 class="font-display text-[1.35rem] mt-1.25 mb-1.75">
                     New Members’ Class
                   </h3>
-                  <p class="text-[0.73rem] leading-[1.45] mb-[7px]">
+                  <p class="text-[0.73rem] leading-[1.45] mb-1.75">
                     Learn our story, discover our beliefs, and find your place.
                   </p>
                   <small class="text-muted text-[0.6rem]"
@@ -976,7 +976,7 @@
                 </div>
                 <a
                   href="#visit"
-                  class="w-[31px] h-[31px] rounded-full border border-line text-red flex items-center justify-center transition group-hover:bg-red group-hover:border-red group-hover:text-white"
+                  class="w-7.75 h-7.75 rounded-full border border-line text-red flex items-center justify-center transition group-hover:bg-red group-hover:border-red group-hover:text-white"
                   >→</a
                 >
               </article>
@@ -989,23 +989,23 @@
           id="visit"
           class="sec text-white bg-[linear-gradient(90deg,rgba(8,38,61,0.95),rgba(18,59,89,0.9)),url('https://images.unsplash.com/photo-1438032005730-c779502df39b?auto=format&fit=crop&w=1800&q=85')] bg-center bg-cover"
         >
-          <div class="wrap grid gap-[45px] sm:grid-cols-2">
+          <div class="wrap grid gap-11.25 sm:grid-cols-2">
             <div class="reveal">
               <p class="eyebrow eyebrow-l">Your first Sunday</p>
               <h2 class="h2 text-white text-[clamp(3rem,7vw,5.2rem)]">
                 We would love<br /><em class="text-blush!">to meet you.</em>
               </h2>
-              <p class="text-white/70! text-[0.86rem] mt-[22px] max-w-[400px]">
+              <p class="text-white/70! text-[0.86rem] mt-5.5 max-w-100">
                 Come as you are. Whether you come alone, with family, or with a
                 friend, our welcome team will be ready for you.
               </p>
-              <div class="border-t border-white/[0.18] mt-[34px] pt-[25px]">
-                <h3 class="font-display text-white text-[1.5rem] mb-[18px]">
+              <div class="border-t border-white/18 mt-8.5 pt-6.25">
+                <h3 class="font-display text-white text-[1.5rem] mb-4.5">
                   Sunday services
                 </h3>
-                <div class="inline-flex items-center gap-[10px] mr-5 mb-[15px]">
+                <div class="inline-flex items-center gap-2.5 mr-5 mb-3.75">
                   <span
-                    class="w-[34px] h-[34px] rounded-full bg-bsoft text-navy flex items-center justify-center"
+                    class="w-8.5 h-8.5 rounded-full bg-bsoft text-navy flex items-center justify-center"
                     >◷</span
                   >
                   <div>
@@ -1015,9 +1015,9 @@
                     >
                   </div>
                 </div>
-                <div class="inline-flex items-center gap-[10px] mr-5 mb-[15px]">
+                <div class="inline-flex items-center gap-2.5 mr-5 mb-3.75">
                   <span
-                    class="w-[34px] h-[34px] rounded-full bg-red-soft text-red flex items-center justify-center"
+                    class="w-8.5 h-8.5 rounded-full bg-red-soft text-red flex items-center justify-center"
                     >◷</span
                   >
                   <div>
@@ -1027,9 +1027,9 @@
                     >
                   </div>
                 </div>
-                <div class="inline-flex items-center gap-[10px] mr-5 mb-[15px]">
+                <div class="inline-flex items-center gap-2.5 mr-5 mb-3.75">
                   <span
-                    class="w-[34px] h-[34px] rounded-full bg-gsoft text-[#886d2e] flex items-center justify-center"
+                    class="w-8.5 h-8.5 rounded-full bg-gsoft text-[#886d2e] flex items-center justify-center"
                     >◷</span
                   >
                   <div>
@@ -1040,7 +1040,7 @@
                   </div>
                 </div>
               </div>
-              <p class="text-white/[0.66]! text-[0.72rem] mt-[17px]">
+              <p class="text-white/66! text-[0.72rem] mt-4.25">
                 ⌖ Maranatha Baptist Church, Ogbomoso<br />Oyo State, Nigeria
               </p>
             </div>
@@ -1053,7 +1053,7 @@
                 >Get Directions</a
               >
               <iframe
-                class="w-full max-w-[600px] h-[450px] border-0"
+                class="w-full max-w-150 h-112.5 border-0"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1845.7791067417736!2d4.271729718141595!3d8.118090451319013!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10370d0030466ae1%3A0x90d5e1b92b9c16c4!2sMaranatha%20Baptist%20Church%2C%20Oke%20owode!5e0!3m2!1sen!2sng!4v1795786965516!5m2!1sen!2sng"
                 allowfullscreen
                 loading="lazy"
@@ -1065,18 +1065,18 @@
 
         <!-- Giving -->
         <section id="giving" class="sec bg-gsoft">
-          <div class="wrap grid gap-[45px] items-center sm:grid-cols-2">
+          <div class="wrap grid gap-11.25 items-center sm:grid-cols-2">
             <div class="reveal">
               <p class="eyebrow">Generosity is worship</p>
-              <h2 class="h2 mb-[22px]">
+              <h2 class="h2 mb-5.5">
                 Together, we can<br /><em>make hope visible.</em>
               </h2>
-              <p class="text-[0.87rem] max-w-[430px]">
+              <p class="text-[0.87rem] max-w-107.5">
                 Your giving supports ministry, missions, discipleship, community
                 care, and the work God has entrusted to Maranatha.
               </p>
               <div
-                class="flex items-center gap-3 border-l-2 border-red mt-[29px] max-w-[430px] pl-[15px]"
+                class="flex items-center gap-3 border-l-2 border-red mt-7.25 max-w-107.5 pl-3.75"
               >
                 <div class="text-red font-display text-[3rem] leading-none">
                   “
@@ -1093,27 +1093,27 @@
               </div>
             </div>
             <form
-              class="reveal bg-white card shadow-[0_20px_60px_rgba(18,59,89,0.12)] p-[27px]"
+              class="reveal bg-white card shadow-[0_20px_60px_rgba(18,59,89,0.12)] p-6.75"
             >
-              <div class="flex items-center justify-between mb-[23px]">
+              <div class="flex items-center justify-between mb-5.75">
                 <h3 class="font-display text-[1.8rem]">Account Details</h3>
                 <span class="text-navy text-[0.62rem]">⌁ Secure</span>
               </div>
               <div>
                 <div
-                  class="flex justify-between py-[15px] border-b border-[#e4e4e4]"
+                  class="flex justify-between py-3.75 border-b border-[#e4e4e4]"
                 >
                   <span class="text-[0.8rem] text-black">Bank Name</span
                   ><strong>XXXXX</strong>
                 </div>
                 <div
-                  class="flex justify-between py-[15px] border-b border-[#e4e4e4]"
+                  class="flex justify-between py-3.75 border-b border-[#e4e4e4]"
                 >
                   <span class="text-[0.8rem] text-black">Account Name</span
                   ><strong>XXXX</strong>
                 </div>
                 <div
-                  class="flex justify-between py-[15px] border-b border-[#e4e4e4]"
+                  class="flex justify-between py-3.75 border-b border-[#e4e4e4]"
                 >
                   <span class="text-[0.8rem] text-black">Account Number</span
                   ><strong>XXXX</strong>
@@ -1125,18 +1125,18 @@
 
         <!-- Contact -->
         <section id="contact" class="sec bg-sand">
-          <div class="wrap grid gap-[45px] sm:grid-cols-2">
+          <div class="wrap grid gap-11.25 sm:grid-cols-2">
             <div class="reveal">
               <p class="eyebrow">We are here for you</p>
-              <h2 class="h2 mb-[22px]">
+              <h2 class="h2 mb-5.5">
                 Let’s begin<br /><em>a conversation.</em>
               </h2>
-              <p class="text-[0.85rem] max-w-[400px]">
+              <p class="text-[0.85rem] max-w-100">
                 Questions, prayer requests, or simply want to say hello? Our
                 church team would be glad to hear from you.
               </p>
               <div
-                class="grid gap-3 mt-8 [&>a]:flex [&>a]:items-center [&>a]:gap-3 [&_small]:block [&_small]:text-muted [&_small]:text-[0.6rem] [&_strong]:block [&_strong]:text-[0.73rem] [&_a>span]:w-[35px] [&_a>span]:h-[35px] [&_a>span]:rounded-full [&_a>span]:bg-red-soft [&_a>span]:text-red [&_a>span]:flex [&_a>span]:items-center [&_a>span]:justify-center"
+                class="grid gap-3 mt-8 [&>a]:flex [&>a]:items-center [&>a]:gap-3 [&_small]:block [&_small]:text-muted [&_small]:text-[0.6rem] [&_strong]:block [&_strong]:text-[0.73rem] [&_a>span]:w-8.75 [&_a>span]:h-8.75 [&_a>span]:rounded-full [&_a>span]:bg-red-soft [&_a>span]:text-red [&_a>span]:flex [&_a>span]:items-center [&_a>span]:justify-center"
               >
                 <a href="tel:+2348000000000"
                   ><span>☎</span>
@@ -1161,19 +1161,19 @@
                 >
               </div>
             </div>
-            <div class="reveal bg-white card p-[26px]">
-              <div class="flex gap-[22px] border-b border-line mb-6">
+            <div class="reveal bg-white card p-6.5">
+              <div class="flex gap-5.5 border-b border-line mb-6">
                 <button
                   type="button"
                   data-form="messageForm"
-                  class="form-tab bg-transparent text-[0.69rem] pb-[13px] border-b-2 border-red text-red font-bold"
+                  class="form-tab bg-transparent text-[0.69rem] pb-3.25 border-b-2 border-red text-red font-bold"
                 >
                   Send a message
                 </button>
                 <button
                   type="button"
                   data-form="prayerForm"
-                  class="form-tab bg-transparent text-[0.69rem] pb-[13px] border-b-2 border-transparent text-muted"
+                  class="form-tab bg-transparent text-[0.69rem] pb-3.25 border-b-2 border-transparent text-muted"
                 >
                   Request prayer
                 </button>
@@ -1239,40 +1239,40 @@
       <a
         href="#contact"
         aria-label="Request prayer"
-        class="fixed bottom-5 right-5 z-[25] w-[60px] h-[60px] rounded-full bg-red text-white flex flex-col items-center justify-center shadow-[0_15px_30px_rgba(181,18,27,0.3)]"
+        class="fixed bottom-5 right-5 z-25 w-15 h-15 rounded-full bg-red text-white flex flex-col items-center justify-center shadow-[0_15px_30px_rgba(181,18,27,0.3)]"
         ><span class="text-[1.1rem] leading-none">♡</span
-        ><small class="text-[0.48rem] mt-[2px]">Prayer</small></a
+        ><small class="text-[0.48rem] mt-0.5">Prayer</small></a
       >
 
       <!-- Footer -->
-      <footer class="bg-navy-dark text-white pt-[65px]">
+      <footer class="bg-navy-dark text-white pt-16.25">
         <div
-          class="wrap grid gap-[38px] pb-[55px] sm:grid-cols-[1.6fr_1fr_1fr_1.2fr]"
+          class="wrap grid gap-9.5 pb-13.75 sm:grid-cols-[1.6fr_1fr_1fr_1.2fr]"
         >
           <div>
-            <a href="#home" class="inline-flex items-center gap-[10px]"
+            <a href="#home" class="inline-flex items-center gap-2.5"
               ><img
                 src="logo.png"
                 alt="Maranatha Baptist Church logo"
-                class="h-[50px] w-12 mix-blend-multiply object-contain"
+                class="h-12.5 w-12 mix-blend-multiply object-contain"
               /><span
                 ><strong
                   class="block text-blush font-display text-[1.05rem] tracking-[-0.03em] leading-none"
                   >Maranatha</strong
                 ><small
-                  class="block text-white/60 text-[0.5rem] font-bold tracking-[0.1em] mt-1 uppercase"
+                  class="block text-white/60 text-[0.5rem] font-bold tracking-widest mt-1 uppercase"
                   >Baptist Church, Ogbomoso</small
                 ></span
               ></a
             >
             <p
-              class="text-white/60! font-display text-base my-[21px] max-w-[260px]"
+              class="text-white/60! font-display text-base my-5.25 max-w-65"
             >
               Oasis of Grace. Raising and building people as God’s envoys to the
               nations.
             </p>
             <div
-              class="flex gap-2 [&>a]:w-[30px] [&>a]:h-[30px] [&>a]:rounded-full [&>a]:border [&>a]:border-white/[0.22] [&>a]:text-white/70 [&>a]:text-[0.61rem] [&>a]:flex [&>a]:items-center [&>a]:justify-center [&>a:hover]:bg-red [&>a:hover]:border-red"
+              class="flex gap-2 [&>a]:w-7.5 [&>a]:h-7.5 [&>a]:rounded-full [&>a]:border [&>a]:border-white/22 [&>a]:text-white/70 [&>a]:text-[0.61rem] [&>a]:flex [&>a]:items-center [&>a]:justify-center [&>a:hover]:bg-red [&>a:hover]:border-red"
             >
               <a href="#" aria-label="Facebook">f</a
               ><a href="#" aria-label="Instagram">ig</a
@@ -1281,10 +1281,10 @@
             </div>
           </div>
           <div
-            class="flex flex-col gap-[11px] [&>a]:text-white/60 [&>a]:text-[0.7rem] [&>a:hover]:text-blush"
+            class="flex flex-col gap-2.75 [&>a]:text-white/60 [&>a]:text-[0.7rem] [&>a:hover]:text-blush"
           >
             <h4
-              class="text-blush text-[0.63rem] tracking-[0.15em] mb-[7px] uppercase"
+              class="text-blush text-[0.63rem] tracking-[0.15em] mb-1.75 uppercase"
             >
               Church
             </h4>
@@ -1292,10 +1292,10 @@
             ><a href="#sermons">Sermons</a><a href="#ministries">Ministries</a>
           </div>
           <div
-            class="flex flex-col gap-[11px] [&>a]:text-white/60 [&>a]:text-[0.7rem] [&>a:hover]:text-blush"
+            class="flex flex-col gap-2.75 [&>a]:text-white/60 [&>a]:text-[0.7rem] [&>a:hover]:text-blush"
           >
             <h4
-              class="text-blush text-[0.63rem] tracking-[0.15em] mb-[7px] uppercase"
+              class="text-blush text-[0.63rem] tracking-[0.15em] mb-1.75 uppercase"
             >
               Connect
             </h4>
@@ -1304,10 +1304,10 @@
             ><a href="#contact">Prayer request</a>
           </div>
           <div
-            class="flex flex-col gap-[11px] [&>p]:text-white/60 [&>p]:text-[0.7rem]"
+            class="flex flex-col gap-2.75 [&>p]:text-white/60 [&>p]:text-[0.7rem]"
           >
             <h4
-              class="text-blush text-[0.63rem] tracking-[0.15em] mb-[7px] uppercase"
+              class="text-blush text-[0.63rem] tracking-[0.15em] mb-1.75 uppercase"
             >
               Join us
             </h4>
@@ -1322,7 +1322,7 @@
           </div>
         </div>
         <div
-          class="wrap flex justify-between border-t border-white/[0.14] text-white/40 text-[0.58rem] pt-[18px] pb-[22px]"
+          class="wrap flex justify-between border-t border-white/[0.14] text-white/40 text-[0.58rem] pt-4.5 pb-5.5"
         >
           <span>© 2026 Maranatha Baptist Church, Ogbomoso.</span
           ><span>Godliness · Excellence · Faithfulness · Love</span>
@@ -1332,7 +1332,7 @@
 
     <div
       id="toast"
-      class="fixed right-5 bottom-[22px] z-[200] bg-navy-dark text-white text-[0.75rem] border-l-4 border-red px-[19px] py-[15px] opacity-0 translate-y-5 pointer-events-none transition duration-300"
+      class="fixed right-5 bottom-5.5 z-200 bg-navy-dark text-white text-[0.75rem] border-l-4 border-red px-4.75 py-3.75 opacity-0 translate-y-5 pointer-events-none transition duration-300"
     ></div>
 
     <script>
