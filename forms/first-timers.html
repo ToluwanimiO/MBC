@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fffdf9" />
+  <title>First-Time Visitor | Maranatha Baptist Church</title>
+    <link rel="stylesheet" href="../styles.css" />
+    <!-- <link rel="stylesheet" href="forms.css" /> -->
+ 
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="#home" aria-label="Maranatha Baptist Church home">
+        <img src="../logo.png" alt="" />
+        <span class="brand-copy">
+          <strong>Maranatha</strong>
+          <small>Baptist Church, Ogbomoso</small>
+        </span>
+      </a>
+
+      <span class="nav-label">First-Time Visitor</span>
+    </div>
+  </header>
+
+  <main >
+    <section class="visit-section section" id="visit">
+          <div class="container visit-layout">
+            <div class="visit-copy reveal">
+              <p class="eyebrow eyebrow-light">Your first Sunday</p>
+
+              <h2>
+                We would love<br />
+                <em>to meet you.</em>
+              </h2>
+
+              <p>
+                Come as you are. Whether you come alone, with family, or with a
+                friend, our welcome team will be ready for you.
+              </p>
+
+              <div class="service-times">
+                <h3>Sunday services</h3>
+
+                <div class="service-time">
+                  <span class="time-icon">◷</span>
+
+                  <div>
+                    <strong>7:30 AM</strong>
+                    <small>Pre Service Prayer</small>
+                  </div>
+                </div>
+
+                <div class="service-time">
+                  <span class="time-icon time-icon-red">◷</span>
+
+                  <div>
+                    <strong>8:00 AM</strong>
+                    <small>Sunday School</small>
+                  </div>
+                </div>
+
+                <div class="service-time">
+                  <span class="time-icon time-icon-gold">◷</span>
+
+                  <div>
+                    <strong>9:00 AM</strong>
+                    <small>Sunday Service</small>
+                  </div>
+                </div>
+              </div>
+
+              <p class="address">
+                ⌖ Maranatha Baptist Church, Ogbomoso<br />
+                Oyo State, Nigeria
+              </p>
+            </div>
+
+            <form class="visit-form reveal" id="visitForm">
+              <div class="form-logo">
+                <img src="logo.png" alt="Maranatha Baptist Church logo" />
+              </div>
+
+              <h3>Plan your visit</h3>
+
+              <p>
+                Tell us when you are coming and we will make sure you feel at
+                home.
+              </p>
+
+              <label>
+                Your name
+                <input
+                  type="text"
+                  name="name"
+                  placeholder="Your full name"
+                  required
+                />
+              </label>
+
+              <label>
+                Phone number
+                <input
+                  type="tel"
+                  name="phone"
+                  placeholder="+234 800 000 0000"
+                  required
+                />
+              </label>
+
+              <div class="form-row">
+                <label>
+                  Visit date
+                  <input type="date" name="date" required />
+                </label>
+
+                <label>
+                  Guests
+                  <select name="guests">
+                    <option>Just me</option>
+                    <option>2 people</option>
+                    <option>3 people</option>
+                    <option>4 people</option>
+                    <option>5+ people</option>
+                  </select>
+                </label>
+              </div>
+
+              <button class="button button-red full-width" type="submit">
+                We’ll save you a seat <span>→</span>
+              </button>
+
+              <small class="form-note">
+                Your details are only used to prepare for your visit.
+              </small>
+            </form>
+          </div>
+        </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Maranatha Baptist Church, Ogbomoso
+      <span> &bull; </span>
+      "... until He comes"
+    </div>
+  </footer>
+      <script src="../script.js"></script>
+
+  <script>
+    const form = document.getElementById("visitor-form");
+    const successMessage = document.getElementById("success-message");
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      if (!form.reportValidity()) return;
+
+      // Demo only. Connect a secure backend to save visitor details.
+      successMessage.style.display = "block";
+      successMessage.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest"
+      });
+
+      form.reset();
+    });
+  </script>
+</body>
+</html>
