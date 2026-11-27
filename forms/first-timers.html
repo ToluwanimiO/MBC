@@ -1,173 +1,245 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#fffdf9" />
-  <title>First-Time Visitor | Maranatha Baptist Church</title>
-    <link rel="stylesheet" href="../styles.css" />
-    <!-- <link rel="stylesheet" href="forms.css" /> -->
- 
-</head>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fffdf9" />
+    <title>First-Time Visitor | Maranatha Baptist Church</title>
+    <link rel="stylesheet" href="../dist/output.css" />
+  </head>
 
-<body>
-  <header class="site-header">
-    <div class="container nav-wrapper">
-      <a class="brand" href="#home" aria-label="Maranatha Baptist Church home">
-        <img src="../logo.png" alt="" />
-        <span class="brand-copy">
-          <strong>Maranatha</strong>
-          <small>Baptist Church, Ogbomoso</small>
-        </span>
-      </a>
+  <body>
+    <header
+      class="bg-[rgba(255,253,249,0.92)] sticky top-0 z-30 transition-shadow"
+    >
+      <div class="wrap flex items-center justify-between h-20.75">
+        <a
+          href="#home"
+          class="inline-flex items-center gap-2.5"
+          aria-label="Maranatha Baptist Church home"
+        >
+          <img
+            src="../logo.png"
+            alt="Maranatha Baptist Church logo"
+            class="h-12.5 w-12 mix-blend-multiply object-contain"
+          />
+          <span>
+            <strong
+              class="block text-red font-display text-[1.05rem] tracking-[-0.03em] leading-none"
+              >Maranatha</strong
+            >
+            <small
+              class="block text-navy text-[0.5rem] font-bold tracking-widest mt-1 uppercase"
+              >Baptist Church, Ogbomoso</small
+            >
+          </span>
+        </a>
+      </div>
+    </header>
 
-      <span class="nav-label">First-Time Visitor</span>
-    </div>
-  </header>
+    <main>
+      <section
+        id="visit"
+        class="sec text-white bg-[linear-gradient(90deg,rgba(8,38,61,0.95),rgba(18,59,89,0.9)),url('https://images.unsplash.com/photo-1438032005730-c779502df39b?auto=format&fit=crop&w=1800&q=85')] bg-center bg-cover"
+      >
+        <div class="wrap grid gap-11.25 sm:grid-cols-2">
+          <div class="reveal">
+            <p class="eyebrow eyebrow-l">Your first Sunday</p>
+            <h2 class="h2 text-white text-[clamp(3rem,7vw,5.2rem)]">
+              We are happy <br /><em class="text-blush!">you came!</em>
+            </h2>
+            <div class="border-t border-white/18 mt-8.5 pt-6.25">
+              <h3 class="font-display text-white text-[1.5rem] mb-4.5">
+                Services
+              </h3>
 
-  <main >
-    <section class="visit-section section" id="visit">
-          <div class="container visit-layout">
-            <div class="visit-copy reveal">
-              <p class="eyebrow eyebrow-light">Your first Sunday</p>
-
-              <h2>
-                We would love<br />
-                <em>to meet you.</em>
-              </h2>
-
-              <p>
-                Come as you are. Whether you come alone, with family, or with a
-                friend, our welcome team will be ready for you.
-              </p>
-
-              <div class="service-times">
-                <h3>Sunday services</h3>
-
-                <div class="service-time">
-                  <span class="time-icon">◷</span>
-
-                  <div>
-                    <strong>7:30 AM</strong>
-                    <small>Pre Service Prayer</small>
-                  </div>
-                </div>
-
-                <div class="service-time">
-                  <span class="time-icon time-icon-red">◷</span>
-
-                  <div>
-                    <strong>8:00 AM</strong>
-                    <small>Sunday School</small>
-                  </div>
-                </div>
-
-                <div class="service-time">
-                  <span class="time-icon time-icon-gold">◷</span>
-
-                  <div>
-                    <strong>9:00 AM</strong>
-                    <small>Sunday Service</small>
-                  </div>
+              <div class="inline-flex items-center gap-2.5 mr-5 mb-3.75">
+                <span
+                  class="w-8.5 h-8.5 rounded-full bg-red-soft text-red flex items-center justify-center"
+                  >◷</span
+                >
+                <div>
+                  <strong class="block text-[0.82rem]">8:00 AM</strong
+                  ><small class="block text-white/55 text-[0.61rem]"
+                    >Sunday School</small
+                  >
                 </div>
               </div>
-
-              <p class="address">
-                ⌖ Maranatha Baptist Church, Ogbomoso<br />
-                Oyo State, Nigeria
-              </p>
+              <div class="inline-flex items-center gap-2.5 mr-5 mb-3.75">
+                <span
+                  class="w-8.5 h-8.5 rounded-full bg-gsoft text-[#886d2e] flex items-center justify-center"
+                  >◷</span
+                >
+                <div>
+                  <strong class="block text-[0.82rem]">9:00 AM</strong
+                  ><small class="block text-white/55 text-[0.61rem]"
+                    >Sunday Service</small
+                  >
+                </div>
+              </div>
+              <div class="inline-flex items-center gap-2.5 mr-5 mb-3.75">
+                <span
+                  class="w-8.5 h-8.5 rounded-full bg-bsoft text-navy flex items-center justify-center"
+                  >◷</span
+                >
+                <div>
+                  <strong class="block text-[0.82rem]">5:30 PM</strong
+                  ><small class="block text-white/55 text-[0.61rem]"
+                    >Mid-Week Service (Wednesdays)</small
+                  >
+                </div>
+              </div>
             </div>
+          </div>
 
-            <form class="visit-form reveal" id="visitForm">
-              <div class="form-logo">
-                <img src="logo.png" alt="Maranatha Baptist Church logo" />
-              </div>
-
-              <h3>Plan your visit</h3>
-
-              <p>
-                Tell us when you are coming and we will make sure you feel at
-                home.
-              </p>
-
-              <label>
-                Your name
+          <form id="visitorForm" class="bg-white card p-6.5">
+            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <label class="lbl">
+                Full name <span class="text-red-700">*</span>
                 <input
+                  class="inp"
                   type="text"
-                  name="name"
+                  name="fullName"
                   placeholder="Your full name"
+                  autocomplete="name"
                   required
                 />
               </label>
 
-              <label>
-                Phone number
+              <label class="lbl">
+                Phone number <span class="text-red-700">*</span>
                 <input
+                  class="inp"
                   type="tel"
                   name="phone"
-                  placeholder="+234 800 000 0000"
+                  placeholder="08012345678"
+                  autocomplete="tel"
                   required
                 />
               </label>
 
-              <div class="form-row">
-                <label>
-                  Visit date
-                  <input type="date" name="date" required />
-                </label>
+              <label class="lbl">
+                Email address
+                <input
+                  class="inp"
+                  type="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                />
+              </label>
 
-                <label>
-                  Guests
-                  <select name="guests">
-                    <option>Just me</option>
-                    <option>2 people</option>
-                    <option>3 people</option>
-                    <option>4 people</option>
-                    <option>5+ people</option>
-                  </select>
-                </label>
-              </div>
+              <label class="lbl">
+                Occupation / School
+                <input
+                  class="inp"
+                  type="text"
+                  name="occupation"
+                  placeholder="Your job, school or profession"
+                />
+              </label>
 
-              <button class="button button-red full-width" type="submit">
-                We’ll save you a seat <span>→</span>
+              <label class="lbl sm:col-span-2">
+                Area of residence
+                <input
+                  class="inp"
+                  type="text"
+                  name="address"
+                  placeholder="Your area or neighbourhood"
+                  autocomplete="address-level2"
+                />
+              </label>
+
+              <label class="lbl">
+                How did you hear about us?
+                <span class="text-red-700">*</span>
+                <select class="inp" name="source" required>
+                  <option value="">Select an option</option>
+                  <option value="Friend or family">Friend or family</option>
+                  <option value="Church member">Church member</option>
+                  <option value="Social media">Social media</option>
+                  <option value="Online search">Online search</option>
+                  <option value="Church programme or event">
+                    Church programme or event
+                  </option>
+                  <option value="Passing by">Passing by</option>
+                  <option value="Other">Other</option>
+                </select>
+              </label>
+
+              <label class="lbl">
+                Purpose of visit
+                <span class="text-red-700">*</span>
+                <select class="inp" name="purpose" required>
+                  <option value="">Select an option</option>
+                  <option value="Sunday worship">Sunday worship</option>
+                  <option value="Special programme or event">
+                    Special programme or event
+                  </option>
+                  <option value="Invited by someone">Invited by someone</option>
+                  <option value="Looking for a church family">
+                    Looking for a church family
+                  </option>
+                  <option value="Seeking spiritual guidance">
+                    Seeking spiritual guidance
+                  </option>
+                  <option value="Other">Other</option>
+                </select>
+              </label>
+
+              <label class="lbl sm:col-span-2">
+                Prayer request <span class="font-normal">(optional)</span>
+                <textarea
+                  class="inp resize-y"
+                  name="prayerRequest"
+                  rows="2"
+                  placeholder="Share a prayer request if you'd like us to pray with you..."
+                ></textarea>
+              </label>
+            </div>
+
+            <div
+              class="mt-4 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between"
+            >
+              <label class="lbl flex items-start gap-2">
+                <input
+                  type="checkbox"
+                  name="updates"
+                  class="accent-red m-0 mt-1 w-auto inline-block"
+                />
+                <span class="font-normal">
+                  I'd like to receive church updates and information.
+                </span>
+              </label>
+
+              <button class="btn btn-red" type="submit">
+                Submit details <span>→</span>
               </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <script src="../script.js"></script>
 
-              <small class="form-note">
-                Your details are only used to prepare for your visit.
-              </small>
-            </form>
-          </div>
-        </section>
-  </main>
+    <script>
+      const form = document.getElementById("visitor-form");
+      const successMessage = document.getElementById("success-message");
 
-  <footer>
-    <div class="container">
-      Maranatha Baptist Church, Ogbomoso
-      <span> &bull; </span>
-      "... until He comes"
-    </div>
-  </footer>
-      <script src="../script.js"></script>
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
 
-  <script>
-    const form = document.getElementById("visitor-form");
-    const successMessage = document.getElementById("success-message");
+        if (!form.reportValidity()) return;
 
-    form.addEventListener("submit", (event) => {
-      event.preventDefault();
+        // Demo only. Connect a secure backend to save visitor details.
+        successMessage.style.display = "block";
+        successMessage.scrollIntoView({
+          behavior: "smooth",
+          block: "nearest",
+        });
 
-      if (!form.reportValidity()) return;
-
-      // Demo only. Connect a secure backend to save visitor details.
-      successMessage.style.display = "block";
-      successMessage.scrollIntoView({
-        behavior: "smooth",
-        block: "nearest"
+        form.reset();
       });
-
-      form.reset();
-    });
-  </script>
-</body>
+    </script>
+  </body>
 </html>

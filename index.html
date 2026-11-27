@@ -27,7 +27,6 @@
         <div
           class="wrap flex items-center justify-center gap-2.25 min-h-9.5 relative"
         >
-          <span class="text-gold">✦</span>
           <p class="text-white/75">
             Welcome to Maranatha Baptist Church, Ogbomoso.
           </p>
@@ -81,9 +80,9 @@
             ><a href="#giving">Give</a>
           </nav>
           <a
-            href="#visit"
+            href="./forms/first-timers.html"
             class="hidden lg:inline-block bg-red text-white rounded-full text-[0.7rem] font-bold px-4.25 py-3"
-            >Join us Sunday <span class="ml-1.75">→</span></a
+            >First Timers <span class="ml-1.75">→</span></a
           >
           <button
             id="menuToggle"
@@ -105,7 +104,7 @@
           class="relative overflow-hidden isolate min-h-205 lg:min-h-[calc(100vh-121px)] bg-[linear-gradient(180deg,#173d59,#b67d61_74%,#4a3027)]"
         >
           <div
-            class="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(6,30,50,0.77),rgba(6,30,50,0.18)_57%,rgba(6,30,50,0.2)),linear-gradient(0deg,rgba(6,30,50,0.62),transparent_55%)]"
+            class="absolute inset-0 -z-10 bg-navy-dark"
           ></div>
           <div
             class="absolute left-12 right-12 top-7.25 max-sm:left-5 max-sm:right-5 max-sm:top-5 flex justify-between text-[0.56rem] font-bold tracking-[0.16em] uppercase text-white/65 z-4"
@@ -125,7 +124,7 @@
               <h1
                 class="font-display font-semibold tracking-[-0.06em] text-white text-[clamp(3.8rem,12vw,6.5rem)]"
               >
-                Where grace<br /><em class="text-blush italic font-medium"
+                Where grace <em class="text-blush italic font-medium"
                   >flows.</em
                 >
               </h1>
@@ -133,15 +132,15 @@
                 class="text-white/77 text-[0.95rem] mt-5.75 mb-7.25 max-w-117.5"
               >
                 Raising and building people as God’s envoys to the nations.
-                Enter a church family where weary hearts are refreshed, lives
-                are strengthened, and purpose is awakened.
+                <!-- Enter a church family where weary hearts are refreshed, lives
+                are strengthened, and purpose is awakened. -->
               </p>
               <div class="flex flex-wrap gap-3">
                 <a class="btn btn-red" href="#visit"
                   >Plan your visit <span>→</span></a
                 >
                 <a class="btn btn-out" href="#salvation"
-                  >Find new life <span>✦</span></a
+                  >Find new life</a
                 >
               </div>
               <div
@@ -225,7 +224,6 @@
               class="reveal relative overflow-hidden bg-navy rounded-[22px] shadow-[0_24px_50px_rgba(18,59,89,0.18)] text-white min-h-57.5 p-6.75"
             >
               <span class="block text-[#8ff3ec] text-[2rem]">⌁</span>
-              <span class="block text-white/48 text-[0.6rem] mt-6">01</span>
               <strong class="block font-display text-[1.9rem] mt-1 mb-1.75"
                 >Come thirsty.</strong
               >
@@ -443,13 +441,19 @@
                   </div>
                 </article>
               </div>
-              <button
-                id="salvationButton"
-                type="button"
-                class="btn btn-red w-full mt-6.75"
+              <a
+                href="https://wa.me/2348142608972?text=Hello%2C%20I%20would%20like%20to%20give%20my%20life%20to%20Jesus.%20My%20name%20is%20."
+                target="_blank"
               >
-                I want to follow Jesus <span>→</span>
-              </button>
+                <button
+                  id="salvationButton"
+                  type="button"
+                  class="btn btn-red w-full mt-6.75"
+                >
+                  I want to follow Jesus <span>→</span>
+                </button>
+
+              </a>
             </div>
           </div>
         </section>
@@ -540,15 +544,15 @@
                 <p class="eyebrow">The latest message</p>
                 <h2 class="h2">Truth for the<br /><em>journey.</em></h2>
               </div>
-              <a class="tlink" href="#sermons"
-                >Browse sermon library <span>→</span></a
+              <a class="tlink" href="https://www.youtube.com/@mbc_ogbomoso" target="_blank"
+                >Watch Sermons on YouTube <span>→</span></a
               >
             </div>
             <article
               class="reveal group grid lg:grid-cols-[1.25fr_0.75fr] bg-navy card text-white overflow-hidden"
             >
               <div
-                class="relative overflow-hidden min-h-72.5 lg:min-h-117.5"
+                class="relative overflow-hidden min-h-72.5 lg:min-h-117.5" onclick="playVideo(this, '032pUapJe-w')"
               >
                 <img
                   class="w-full h-full transition duration-700 group-hover:scale-[1.06]"
@@ -571,7 +575,7 @@
               </div>
               <div class="self-center px-7 py-8.75 lg:px-11.25 lg:py-13.75">
                 <span class="tag text-[#f0bdba]!"
-                  >Sunday message · Faith for today</span
+                  >Sunday message </span
                 >
                 <h3
                   class="font-display tracking-[-0.06em] text-[clamp(2.2rem,6vw,3.8rem)] my-3.75"
@@ -602,15 +606,20 @@
                   </div>
                 </div>
                 <div class="flex flex-wrap items-center gap-4">
-                  <button type="button" class="btn btn-red">
-                    Watch message <span>▶</span>
-                  </button>
-                  <button
-                    type="button"
-                    class="bg-transparent text-white text-[0.7rem]"
-                  >
-                    ♬ Listen to audio
-                  </button>
+                  <a href="https://www.youtube.com/watch?v=032pUapJe-w" target="_blank">
+                    <button type="button" class="btn btn-red">
+                      Watch message <span>▶</span>
+                    </button>
+                  </a>
+                  <a href="https://web.telegram.org/k/#@mbc_ogbomoso" target="_blank">
+                     <button
+                      type="button"
+                      class="bg-transparent text-white text-[0.7rem]"
+                    >
+                      ♬ Listen to audio
+                    </button>
+                  </a>
+                 
                 </div>
               </div>
             </article>
@@ -897,8 +906,7 @@
                 We would love<br /><em class="text-blush!">to meet you.</em>
               </h2>
               <p class="text-white/70! text-[0.86rem] mt-5.5 max-w-100">
-                Come as you are. Whether you come alone, with family, or with a
-                friend, our welcome team will be ready for you.
+                Come as you are, ready to encounter God. 
               </p>
               <div class="border-t border-white/18 mt-8.5 pt-6.25">
                 <h3 class="font-display text-white text-[1.5rem] mb-4.5">
@@ -941,18 +949,8 @@
                   </div>
                 </div>
               </div>
-              <p class="text-white/66! text-[0.72rem] mt-4.25">
-                ⌖ Maranatha Baptist Church, Ogbomoso<br />Oyo State, Nigeria
-              </p>
             </div>
             <div>
-              <a
-                href="https://www.google.com/maps/search/?api=1&query=Maranatha+Baptist+Church+Oke+owode+Ogbomoso"
-                target="_blank"
-                rel="noopener"
-                class="btn btn-red mb-3"
-                >Get Directions</a
-              >
               <iframe
                 class="w-full max-w-150 h-112.5 border-0"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1845.7791067417736!2d4.271729718141595!3d8.118090451319013!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10370d0030466ae1%3A0x90d5e1b92b9c16c4!2sMaranatha%20Baptist%20Church%2C%20Oke%20owode!5e0!3m2!1sen!2sng!4v1795786965516!5m2!1sen!2sng"
@@ -1025,7 +1023,7 @@
         </section>
 
         <!-- Contact -->
-        <section id="contact" class="sec bg-sand">
+        <!-- <section id="contact" class="sec bg-sand">
           <div class="wrap grid gap-11.25 sm:grid-cols-2">
             <div class="reveal">
               <p class="eyebrow">We are here for you</p>
@@ -1134,12 +1132,13 @@
               </form>
             </div>
           </div>
-        </section>
+        </section> -->
       </main>
 
       <a
-        href="#contact"
+        href="https://wa.me/2348142608972?text=Hello,%20My%20name%20is%20:%0A%0AAnd%20I%20would%20like%20prayers%20in%20this%20area%20of%20my%20life:%20"
         aria-label="Request prayer"
+        target="_blank"
         class="fixed bottom-5 right-5 z-25 w-15 h-15 rounded-full bg-red text-white flex flex-col items-center justify-center shadow-[0_15px_30px_rgba(181,18,27,0.3)]"
         ><span class="text-[1.1rem] leading-none">♡</span
         ><small class="text-[0.48rem] mt-0.5">Prayer</small></a
@@ -1201,8 +1200,7 @@
               Connect
             </h4>
             <a href="#visit">Plan a visit</a><a href="#giving">Give online</a
-            ><a href="#salvation">Follow Jesus</a
-            ><a href="#contact">Prayer request</a>
+            ><a href="#salvation">Follow Jesus</a>
           </div>
           <div
             class="flex flex-col gap-2.75 [&>p]:text-white/60 [&>p]:text-[0.7rem]"
@@ -1258,10 +1256,10 @@
             $("#mainNav").classList.remove("grid");
           }),
       );
-      $("#salvationButton").onclick = () => {
-        location.hash = "contact";
-        toast("We would love to pray with you.");
-      };
+      // $("#salvationButton").onclick = () => {
+      //   location.hash = "contact";
+      //   toast("We would love to pray with you.");
+      // };
       $$(".form-tab").forEach(
         (b) =>
           (b.onclick = () => {
@@ -1294,7 +1292,16 @@
           }),
         { threshold: 0.12 },
       );
-      $$(".reveal").forEach((el) => io.observe(el));
+      $$(".reveal").forEach((el) => io.observe(el));      
+      function playVideo(container, videoId) {
+        container.innerHTML = `<iframe 
+          src="https://youtube.com/embed/${videoId}?autoplay=1&mute=1" 
+          title="YouTube video player" 
+          class="absolute inset-0 size-full border-0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen>
+        </iframe>`;
+      }
     </script>
   </body>
 </html>
