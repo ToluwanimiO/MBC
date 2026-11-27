@@ -1,0 +1,24 @@
+{
+  "name": "mbc",
+  "version": "1.0.0",
+  "description": "",
+  "main": "oasis-experience.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ToluwanimiO/MBC.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ToluwanimiO/MBC/issues"
+  },
+  "homepage": "https://github.com/ToluwanimiO/MBC#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

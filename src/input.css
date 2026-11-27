@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-sm: 650px;
+  --breakpoint-lg: 950px;
+  --color-red: #b5121b;
+  --color-red-dark: #780d14;
+  --color-red-soft: #f7dfe0;
+  --color-navy: #123b59;
+  --color-navy-dark: #08263d;
+  --color-bsoft: #dcebf2;
+  --color-gold: #d2a84a;
+  --color-gsoft: #f3e7c9;
+  --color-cream: #fffdf9;
+  --color-sand: #f5f1eb;
+  --color-ink: #18252d;
+  --color-muted: #65727a;
+  --color-line: #e8e2da;
+  --color-blush: #f3c5c3;
+  --font-body: "DM Sans", sans-serif;
+  --font-display: "Playfair Display", serif;
+}
+@layer base {
+  body {
+    @apply bg-cream text-ink font-body leading-[1.6] overflow-x-hidden;
+  }
+  img {
+    @apply block max-w-full object-cover;
+  }
+  button {
+    @apply cursor-pointer;
+  }
+  p {
+    @apply text-muted;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply leading-[1.08];
+  }
+}
+@layer components {
+  .wrap {
+    @apply mx-auto w-[calc(100%-40px)] max-w-285 sm:w-[min(1140px,calc(100%-70px))];
+  }
+  .sec {
+    @apply py-23 lg:py-32.5;
+  }
+  .eyebrow {
+    @apply text-red text-[0.68rem] font-bold tracking-[0.18em] mb-3.75 uppercase;
+  }
+  .eyebrow-l {
+    @apply text-[#f4d7d5];
+  }
+  .h2 {
+    @apply font-display font-semibold tracking-[-0.06em] text-[clamp(2.7rem,7vw,5rem)];
+  }
+  .h2 em,
+  .h3 em {
+    @apply text-red italic font-medium;
+  }
+  .h3 {
+    @apply font-display;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-3.25 rounded-full text-[0.74rem] font-bold px-5.5 py-3.75 transition duration-250 hover:-translate-y-0.75;
+  }
+  .btn-red {
+    @apply bg-red text-white shadow-[0_12px_25px_rgba(181,18,27,0.2)] hover:bg-red-dark hover:shadow-[0_18px_35px_rgba(181,18,27,0.3)];
+  }
+  .btn-navy {
+    @apply bg-navy text-white hover:bg-navy-dark;
+  }
+  .btn-out {
+    @apply border border-white/55 text-white hover:bg-white/13;
+  }
+  .tlink {
+    @apply inline-flex gap-2.5 text-red text-[0.74rem] font-bold whitespace-nowrap;
+  }
+  .split {
+    @apply flex items-end justify-between mb-11.25;
+  }
+  .tag {
+    @apply block text-red text-[0.6rem] font-bold tracking-[0.13em] uppercase;
+  }
+  .card {
+    @apply rounded-[22px];
+  }
+  .lbl {
+    @apply block text-ink text-[0.67rem] font-bold mb-3.75;
+  }
+  .inp {
+    @apply block w-full bg-cream border border-line rounded-[9px] text-ink text-[0.76rem] mt-1.75 px-3.5 py-3.25 outline-hidden transition focus:border-red focus:shadow-[0_0_0_3px_rgba(181,18,27,0.1)];
+  }
+  .reveal {
+    @apply opacity-0 translate-y-6.5 transition duration-800;
+  }
+  .reveal.visible {
+    @apply opacity-100 translate-y-0;
+  }
+}
