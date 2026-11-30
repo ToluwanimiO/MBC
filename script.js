@@ -75,48 +75,48 @@ document.addEventListener("DOMContentLoaded", () => {
 
   /* Forms */
 
-  document.querySelectorAll("form").forEach((form) => {
-    form.addEventListener("submit", (event) => {
-      event.preventDefault();
+  // document.querySelectorAll("form").forEach((form) => {
+  //   form.addEventListener("submit", (event) => {
+  //     event.preventDefault();
 
-      if (!form.checkValidity()) {
-        form.reportValidity();
-        return;
-      }
+  //     if (!form.checkValidity()) {
+  //       form.reportValidity();
+  //       return;
+  //     }
 
-      if (form.id === "visitForm") {
-        showToast(
-          "Thank you. We’ll prepare a place for you at Maranatha."
-        );
-      } else if (form.id === "givingForm") {
-        const amount =
-          form.querySelector(
-            "[name='amount']"
-          )?.value;
+  //     if (form.id === "visitForm") {
+  //       showToast(
+  //         "Thank you. We’ll prepare a place for you at Maranatha."
+  //       );
+  //     } else if (form.id === "givingForm") {
+  //       const amount =
+  //         form.querySelector(
+  //           "[name='amount']"
+  //         )?.value;
 
-        const category =
-          form.querySelector(
-            "[name='category']"
-          )?.value;
+  //       const category =
+  //         form.querySelector(
+  //           "[name='category']"
+  //         )?.value;
 
-        showToast(
-          `${category} gift of ₦${Number(
-            amount
-          ).toLocaleString()} is ready for payment.`
-        );
-      } else if (form.id === "prayerForm") {
-        showToast(
-          "Your prayer request has been received. We are praying with you."
-        );
-      } else {
-        showToast(
-          "Thank you for reaching out. Our church team will respond soon."
-        );
-      }
+  //       showToast(
+  //         `${category} gift of ₦${Number(
+  //           amount
+  //         ).toLocaleString()} is ready for payment.`
+  //       );
+  //     } else if (form.id === "prayerForm") {
+  //       showToast(
+  //         "Your prayer request has been received. We are praying with you."
+  //       );
+  //     } else {
+  //       showToast(
+  //         "Thank you for reaching out. Our church team will respond soon."
+  //       );
+  //     }
 
-      form.reset();
-    });
-  });
+  //     form.reset();
+  //   });
+  // });
 
   /* Salvation button */
 
