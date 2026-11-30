@@ -390,7 +390,6 @@
 
           const result = await response.json();
           if (result.status === "success") {
-            alert("Form submitted and picture sent!");
             successMessage.classList.remove("-translate-y-[150%]", "opacity-0");
             successMessage.classList.add("translate-y-0", "opacity-100");
             form.reset();
@@ -400,10 +399,13 @@
               successMessage.classList.add("-translate-y-[150%]", "opacity-0");
             }, 5000);
           } else {
-            alert("Error: " + result.message);
+            successMessage.classList.remove("-translate-y-[150%]", "opacity-0");
+            successMessage.classList.add("translate-y-0", "opacity-100");
+            successMessage.classList.innerText = "Error: " + result.message;
           }
         } catch (error) {
-          alert("Network error: " + error.message);
+          successMessage.classList.innerText =
+            "Network error: " + error.message;
         }
       });
     </script>
