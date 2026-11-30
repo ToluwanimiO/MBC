@@ -15,7 +15,7 @@
     >
       <div class="wrap flex items-center justify-between h-20.75">
         <a
-          href="#home"
+          href="./"
           class="inline-flex items-center gap-2.5"
           aria-label="Maranatha Baptist Church home"
         >
@@ -392,9 +392,9 @@
           if (result.status === "success") {
             successMessage.classList.remove("-translate-y-[150%]", "opacity-0");
             successMessage.classList.add("translate-y-0", "opacity-100");
-            form.reset();
 
             setTimeout(() => {
+              form.reset();
               successMessage.classList.remove("translate-y-0", "opacity-100");
               successMessage.classList.add("-translate-y-[150%]", "opacity-0");
             }, 5000);
@@ -403,7 +403,8 @@
             successMessage.classList.add("translate-y-0", "opacity-100");
             successMessage.classList.innerText = "Error: " + result.message;
           }
-        } catch (error) {
+        } 
+        catch (error) {
           successMessage.classList.innerText =
             "Network error: " + error.message;
         }

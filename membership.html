@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fffdf9" />
+    <title>Membership Directory | Maranatha Baptist Church</title>
+    <link rel="stylesheet" href="./dist/output.css" />
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas-pro/dist/html2canvas-pro.min.js"></script>
+  </head>
+
+  <body>
+    <header
+      class="sticky top-0 z-30 bg-[rgba(255,253,249,0.92)] transition-shadow"
+    >
+      <div class="wrap flex h-20.75 items-center justify-between">
+        <a
+          href="./"
+          class="inline-flex items-center gap-2.5"
+          aria-label="Maranatha Baptist Church home"
+        >
+          <img
+            src="./logo.png"
+            alt="Maranatha Baptist Church logo"
+            class="h-12.5 w-12 mix-blend-multiply object-contain"
+          />
+          <span>
+            <strong
+              class="block font-display text-[1.05rem] leading-none tracking-[-0.03em] text-red"
+            >
+              Maranatha
+            </strong>
+            <small
+              class="mt-1 block text-[0.5rem] font-bold uppercase tracking-widest text-navy"
+            >
+              Baptist Church, Ogbomoso
+            </small>
+          </span>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <section
+        id="membership"
+        class="bg-[linear-gradient(180deg,#fffdf9_0%,#f7f3ed_100%)] py-12 text-navy sm:py-20"
+      >
+        <div class="wrap mx-auto max-w-5xl px-4">
+          <!-- Page introduction -->
+          <div class="mx-auto mb-10 max-w-2xl text-center">
+            <p class="eyebrow mb-4">Maranatha Baptist Church, Ogbomoso</p>
+
+            <h1 class="h2 text-[clamp(2.6rem,6vw,4.5rem)]">
+              Membership <em class="text-red">Form</em>
+            </h1>
+
+            <p
+              class="mx-auto mt-4 max-w-xl text-sm leading-7 text-navy/65 sm:text-base"
+            >
+              We are glad to have you as part of our church family. Please
+              complete the form below to help us keep our membership records up
+              to date and serve you better.
+            </p>
+
+            <div class="mx-auto mt-6 h-1 w-16 rounded-full bg-red"></div>
+          </div>
+          <div
+            id="success-message"
+            role="status"
+            aria-live="polite"
+            class="fixed left-1/2 top-5 z-50 w-[calc(100%-2rem)] max-w-md -translate-x-1/2 -translate-y-[150%] opacity-0 rounded-xl bg-[#123b59] px-5 py-4 text-center text-[#fffdf9] shadow-lg transition-all duration-300 ease-out pointer-events-none"
+          >
+            Thank you for visiting! Your details have been received.
+          </div>
+          <form
+            id="membership-form"
+            class="card space-y-9 bg-white p-5 shadow-sm sm:p-9 lg:p-11"
+          >
+            <!-- Personal information -->
+            <fieldset class="space-y-5">
+              <legend class="mb-5 w-full border-b border-navy/10 pb-4">
+                <span class="flex items-center gap-3">
+                  <span
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-red-soft font-display text-lg text-red"
+                    >01</span
+                  >
+                  <span>
+                    <strong class="block font-display text-xl text-navy"
+                      >Personal Information</strong
+                    >
+                    <small class="text-xs text-navy/55"
+                      >Tell us a little about yourself.</small
+                    >
+                  </span>
+                </span>
+              </legend>
+
+              <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                <label class="lbl sm:col-span-2" for="fullName">
+                  Full name <span class="text-red-700">*</span>
+                  <input
+                    class="inp"
+                    id="fullName"
+                    name="fullName"
+                    type="text"
+                    autocomplete="name"
+                    placeholder="Enter your full name"
+                    required
+                  />
+                </label>
+
+                <label class="lbl" for="ageGroup">
+                  Age group <span class="text-red-700">*</span>
+                  <select class="inp" id="ageGroup" name="ageGroup" required>
+                    <option value="">Select age group</option>
+                    <option>Children (0–12 years)</option>
+                    <option>Teens and Youths (13–29 years)</option>
+                    <option>
+                      Young Adults and Adults (30 years and above)
+                    </option>
+                  </select>
+                </label>
+
+                <label class="lbl" for="dateOfBirth">
+                  Date of birth <span class="text-red-700">*</span>
+                  <input
+                    class="inp"
+                    id="dateOfBirth"
+                    name="dateOfBirth"
+                    type="date"
+                    required
+                  />
+                </label>
+
+                <label class="lbl" for="maritalStatus">
+                  Marital status <span class="text-red-700">*</span>
+                  <select
+                    class="inp"
+                    id="maritalStatus"
+                    name="maritalStatus"
+                    required
+                  >
+                    <option value="">Select marital status</option>
+                    <option>Single</option>
+                    <option>Married</option>
+                    <option>Widow/Widower</option>
+                  </select>
+                </label>
+
+                <label
+                  class="lbl hidden"
+                  id="anniversaryField"
+                  for="weddingAnniversary"
+                >
+                  Wedding anniversary
+                  <input
+                    class="inp"
+                    id="weddingAnniversary"
+                    name="weddingAnniversary"
+                    type="date"
+                  />
+                </label>
+
+                <label class="lbl sm:col-span-2" for="homeAddress">
+                  Home address <span class="text-red-700">*</span>
+                  <textarea
+                    class="inp resize-y"
+                    id="homeAddress"
+                    name="homeAddress"
+                    rows="2"
+                    autocomplete="street-address"
+                    placeholder="Enter your residential address"
+                    required
+                  ></textarea>
+                </label>
+
+                <label class="lbl" for="phone">
+                  Phone number <span class="text-red-700">*</span>
+                  <input
+                    class="inp"
+                    id="phone"
+                    name="phone"
+                    type="tel"
+                    autocomplete="tel"
+                    placeholder="08012345678"
+                    required
+                  />
+                </label>
+
+                <label class="lbl" for="work">
+                  Work / Career / School
+                  <input
+                    class="inp"
+                    id="work"
+                    name="work"
+                    type="text"
+                    placeholder="Your occupation or institution"
+                  />
+                </label>
+
+                <label class="lbl sm:col-span-2" for="schoolLevel">
+                  Class / Level in school
+                  <input
+                    class="inp"
+                    id="schoolLevel"
+                    name="schoolLevel"
+                    type="text"
+                    placeholder="e.g. JSS 2, SS 3, 300 Level"
+                  />
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- Spiritual journey -->
+            <fieldset class="space-y-5">
+              <legend class="mb-5 w-full border-b border-navy/10 pb-4">
+                <span class="flex items-center gap-3">
+                  <span
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-bsoft font-display text-lg text-navy"
+                    >02</span
+                  >
+                  <span>
+                    <strong class="block font-display text-xl text-navy"
+                      >Spiritual Journey</strong
+                    >
+                    <small class="text-xs text-navy/55"
+                      >Help us understand your discipleship journey.</small
+                    >
+                  </span>
+                </span>
+              </legend>
+
+              <div>
+                <p class="lbl mb-3">
+                  Discipleship training completed
+                  <span class="mt-1 block font-normal text-navy/55">
+                    Select all the programmes you have completed.
+                  </span>
+                </p>
+
+                <div class="grid grid-cols-1 gap-2 sm:grid-cols-2">
+                  <label
+                    class="flex cursor-pointer items-start gap-3 rounded-lg border border-navy/10 p-3 text-sm transition hover:border-red/40 hover:bg-red-soft/30"
+                  >
+                    <input
+                      class="mt-1 accent-red"
+                      type="checkbox"
+                      name="discipleship"
+                      value="MBC 100L"
+                    />
+                    MBC 100L
+                  </label>
+                  <label
+                    class="flex cursor-pointer items-start gap-3 rounded-lg border border-navy/10 p-3 text-sm transition hover:border-red/40 hover:bg-red-soft/30"
+                  >
+                    <input
+                      class="mt-1 accent-red"
+                      type="checkbox"
+                      name="discipleship"
+                      value="MBC 200L"
+                    />
+                    MBC 200L
+                  </label>
+                  <label
+                    class="flex cursor-pointer items-start gap-3 rounded-lg border border-navy/10 p-3 text-sm transition hover:border-red/40 hover:bg-red-soft/30"
+                  >
+                    <input
+                      class="mt-1 accent-red"
+                      type="checkbox"
+                      name="discipleship"
+                      value="MBC 300L"
+                    />
+                    MBC 300L
+                  </label>
+                  <label
+                    class="flex cursor-pointer items-start gap-3 rounded-lg border border-navy/10 p-3 text-sm transition hover:border-red/40 hover:bg-red-soft/30"
+                  >
+                    <input
+                      class="mt-1 accent-red"
+                      type="checkbox"
+                      name="discipleship"
+                      value="MBC 400L"
+                    />
+                    MBC 400L
+                  </label>
+                  <label
+                    class="flex cursor-pointer items-start gap-3 rounded-lg border border-navy/10 p-3 text-sm transition hover:border-red/40 hover:bg-red-soft/30"
+                  >
+                    <input
+                      class="mt-1 accent-red"
+                      type="checkbox"
+                      name="discipleship"
+                      value="Follow the Master"
+                    />
+                    Follow the Master
+                  </label>
+                  <label
+                    class="flex cursor-pointer items-start gap-3 rounded-lg border border-navy/10 p-3 text-sm transition hover:border-red/40 hover:bg-red-soft/30"
+                  >
+                    <input
+                      class="mt-1 accent-red"
+                      type="checkbox"
+                      name="discipleship"
+                      value="Serve the Master"
+                    />
+                    Serve the Master
+                  </label>
+                  <label
+                    class="flex cursor-pointer items-start gap-3 rounded-lg border border-navy/10 p-3 text-sm transition hover:border-red/40 hover:bg-red-soft/30"
+                  >
+                    <input
+                      class="mt-1 accent-red"
+                      type="checkbox"
+                      name="discipleship"
+                      value="In God's Presence"
+                    />
+                    In God's Presence
+                  </label>
+                  <label
+                    class="flex cursor-pointer items-start gap-3 rounded-lg border border-navy/10 p-3 text-sm transition hover:border-red/40 hover:bg-red-soft/30"
+                  >
+                    <input
+                      class="mt-1 accent-red"
+                      type="checkbox"
+                      name="discipleship"
+                      value="Master Life"
+                    />
+                    Master Life
+                  </label>
+                  <label
+                    class="flex cursor-pointer items-start gap-3 rounded-lg border border-navy/10 p-3 text-sm transition hover:border-red/40 hover:bg-red-soft/30"
+                  >
+                    <input
+                      class="mt-1 accent-red"
+                      type="checkbox"
+                      name="discipleship"
+                      value="Experiencing God"
+                    />
+                    Experiencing God
+                  </label>
+                  <label
+                    class="flex cursor-pointer items-start gap-3 rounded-lg border border-navy/10 p-3 text-sm transition hover:border-red/40 hover:bg-red-soft/30"
+                  >
+                    <input
+                      class="mt-1 accent-red"
+                      type="checkbox"
+                      name="discipleship"
+                      value="The Mind of Christ"
+                    />
+                    The Mind of Christ
+                  </label>
+                </div>
+              </div>
+
+              <label class="lbl" for="salvationExperience">
+                Salvation experience
+                <textarea
+                  class="inp resize-y"
+                  id="salvationExperience"
+                  name="salvationExperience"
+                  rows="4"
+                  placeholder="Briefly share your salvation experience..."
+                ></textarea>
+              </label>
+            </fieldset>
+
+            <!-- Church involvement -->
+            <fieldset class="space-y-5">
+              <legend class="mb-5 w-full border-b border-navy/10 pb-4">
+                <span class="flex items-center gap-3">
+                  <span
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-gsoft font-display text-lg text-[#886d2e]"
+                    >03</span
+                  >
+                  <span>
+                    <strong class="block font-display text-xl text-navy"
+                      >Church Involvement</strong
+                    >
+                    <small class="text-xs text-navy/55"
+                      >Tell us where you serve in the church.</small
+                    >
+                  </span>
+                </span>
+              </legend>
+
+              <div>
+                <p class="lbl mb-3">
+                  Units in church
+                  <span class="mt-1 block font-normal text-navy/55">
+                    Select all units you currently belong to.
+                  </span>
+                </p>
+
+                <div
+                  class="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3"
+                >
+                  <label
+                    class="flex items-center gap-3 rounded-lg border border-navy/10 p-3 text-sm hover:border-red/40"
+                  >
+                    <input
+                      class="accent-red"
+                      type="checkbox"
+                      name="churchUnits"
+                      value="Choir"
+                    />
+                    Choir
+                  </label>
+                  <label
+                    class="flex items-center gap-3 rounded-lg border border-navy/10 p-3 text-sm hover:border-red/40"
+                  >
+                    <input
+                      class="accent-red"
+                      type="checkbox"
+                      name="churchUnits"
+                      value="Ushering"
+                    />
+                    Ushering
+                  </label>
+                  <label
+                    class="flex items-center gap-3 rounded-lg border border-navy/10 p-3 text-sm hover:border-red/40"
+                  >
+                    <input
+                      class="accent-red"
+                      type="checkbox"
+                      name="churchUnits"
+                      value="R.A/G.A/Lydia"
+                    />
+                    R.A / G.A / Lydia
+                  </label>
+                  <label
+                    class="flex items-center gap-3 rounded-lg border border-navy/10 p-3 text-sm hover:border-red/40"
+                  >
+                    <input
+                      class="accent-red"
+                      type="checkbox"
+                      name="churchUnits"
+                      value="MMU/WMU"
+                    />
+                    MMU / WMU
+                  </label>
+                  <label
+                    class="flex items-center gap-3 rounded-lg border border-navy/10 p-3 text-sm hover:border-red/40"
+                  >
+                    <input
+                      class="accent-red"
+                      type="checkbox"
+                      name="churchUnits"
+                      value="Prayer"
+                    />
+                    Prayer
+                  </label>
+                  <label
+                    class="flex items-center gap-3 rounded-lg border border-navy/10 p-3 text-sm hover:border-red/40"
+                  >
+                    <input
+                      class="accent-red"
+                      type="checkbox"
+                      name="churchUnits"
+                      value="Follow Up Team"
+                    />
+                    Follow Up Team
+                  </label>
+                  <label
+                    class="flex items-center gap-3 rounded-lg border border-navy/10 p-3 text-sm hover:border-red/40"
+                  >
+                    <input
+                      class="accent-red"
+                      type="checkbox"
+                      name="churchUnits"
+                      value="Welfare"
+                    />
+                    Welfare
+                  </label>
+                  <label
+                    class="flex items-center gap-3 rounded-lg border border-navy/10 p-3 text-sm hover:border-red/40"
+                  >
+                    <input
+                      class="accent-red"
+                      type="checkbox"
+                      name="churchUnits"
+                      value="Media & Publicity"
+                    />
+                    Media &amp; Publicity
+                  </label>
+                  <label
+                    class="flex items-center gap-3 rounded-lg border border-navy/10 p-3 text-sm hover:border-red/40"
+                  >
+                    <input
+                      class="accent-red"
+                      type="checkbox"
+                      name="churchUnits"
+                      value="Technical Unit"
+                    />
+                    Technical Unit
+                  </label>
+                  <label
+                    class="flex items-center gap-3 rounded-lg border border-navy/10 p-3 text-sm hover:border-red/40"
+                  >
+                    <input
+                      class="accent-red"
+                      type="checkbox"
+                      name="churchUnits"
+                      value="Sunday School"
+                    />
+                    Sunday School
+                  </label>
+                  <label
+                    class="flex items-center gap-3 rounded-lg border border-navy/10 p-3 text-sm hover:border-red/40"
+                  >
+                    <input
+                      class="accent-red"
+                      type="checkbox"
+                      name="churchUnits"
+                      value="Sanctuary Unit"
+                    />
+                    Sanctuary Unit
+                  </label>
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- Feedback -->
+            <fieldset class="space-y-5">
+              <legend class="mb-5 w-full border-b border-navy/10 pb-4">
+                <span class="flex items-center gap-3">
+                  <span
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-red-soft font-display text-lg text-red"
+                    >04</span
+                  >
+                  <span>
+                    <strong class="block font-display text-xl text-navy"
+                      >Suggestions & Feedback</strong
+                    >
+                    <small class="text-xs text-navy/55"
+                      >Your thoughts can help us grow together.</small
+                    >
+                  </span>
+                </span>
+              </legend>
+
+              <label class="lbl" for="suggestion">
+                Suggestion box
+                <span class="mt-1 block font-normal text-navy/55">
+                  Share any short suggestion you have for the church.
+                </span>
+                <textarea
+                  class="inp resize-y"
+                  id="suggestion"
+                  name="suggestion"
+                  rows="3"
+                  placeholder="Your suggestion..."
+                ></textarea>
+              </label>
+            </fieldset>
+
+            <!-- Submission -->
+            <div class="border-t border-navy/10 pt-6">
+              <p class="mb-5 text-xs leading-6 text-navy/55">
+                Please review your details before submitting. Your information
+                will help the church maintain its membership records.
+              </p>
+
+              <button
+                class="btn btn-red flex w-full items-center justify-center gap-3 sm:ml-auto sm:w-auto"
+                type="submit"
+              >
+                Submit membership form <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </form>
+
+          <p class="mt-7 text-center text-xs text-navy/50">
+            Maranatha Baptist Church, Ogbomoso
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script>
+    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwcKh6Rx9MjIQJ6eDzSVwos1he8QyKRAeOay8jMhMFtxi6Hpre9cnUsww-SXjAFD6F32w/exec"
+      const maritalStatus = document.getElementById("maritalStatus");
+      const anniversaryField = document.getElementById("anniversaryField");
+      const weddingAnniversary = document.getElementById("weddingAnniversary");
+
+      maritalStatus.addEventListener("change", () => {
+        const isMarried = maritalStatus.value === "Married";
+
+        anniversaryField.classList.toggle("hidden", !isMarried);
+        weddingAnniversary.required = isMarried;
+
+        if (!isMarried) {
+          weddingAnniversary.value = "";
+        }
+      });
+      const form = document.getElementById("membership-form");
+            const successMessage = document.getElementById("success-message");
+
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+
+        if (!event.currentTarget.reportValidity()) return;
+        const formData = new FormData(form);
+        const dataObject = Object.fromEntries(formData.entries());
+        
+        console.log(dataObject);
+        try {
+          const response = await fetch(SCRIPT_URL, {
+            method: "POST",
+            // Using text/plain prevents browser CORS preflight blocks with Google Apps Script
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify(dataObject),
+          });
+
+          const result = await response.json();
+          if (result.status === "success") {
+            successMessage.classList.remove("-translate-y-[150%]", "opacity-0");
+            successMessage.classList.add("translate-y-0", "opacity-100");
+
+            setTimeout(() => {
+              form.reset();
+              successMessage.classList.remove("translate-y-0", "opacity-100");
+              successMessage.classList.add("-translate-y-[150%]", "opacity-0");
+            }, 5000);
+          } else {
+            successMessage.classList.remove("-translate-y-[150%]", "opacity-0");
+            successMessage.classList.add("translate-y-0", "opacity-100");
+            successMessage.classList.innerText = "Error: " + result.message;
+          }
+        } catch (error) {
+          successMessage.classList.innerText =
+            "Network error: " + error.message;
+        }
+      });
+    </script>
+
+    <script src="./script.js"></script>    
+  </body>
+</html>
