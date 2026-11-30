@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fffdf9" />
+    <title>Membership Directory | Maranatha Baptist Church</title>
+    <link rel="stylesheet" href="./dist/output.css" />
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas-pro/dist/html2canvas-pro.min.js"></script>
+  </head>
+
+  <body>
+    <header
+      class="sticky top-0 z-30 bg-[rgba(255,253,249,0.92)] transition-shadow"
+    >
+      <div class="wrap flex h-20.75 items-center justify-between">
+        <a
+          href="./"
+          class="inline-flex items-center gap-2.5"
+          aria-label="Maranatha Baptist Church home"
+        >
+          <img
+            src="./logo.png"
+            alt="Maranatha Baptist Church logo"
+            class="h-12.5 w-12 mix-blend-multiply object-contain"
+          />
+          <span>
+            <strong
+              class="block font-display text-[1.05rem] leading-none tracking-[-0.03em] text-red"
+            >
+              Maranatha
+            </strong>
+            <small
+              class="mt-1 block text-[0.5rem] font-bold uppercase tracking-widest text-navy"
+            >
+              Baptist Church, Ogbomoso
+            </small>
+          </span>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <section
+        id="evangelism"
+        class="bg-[linear-gradient(180deg,#fffdf9_0%,#f7f3ed_100%)] py-12 text-navy sm:py-20"
+      >
+        <div class="wrap mx-auto max-w-5xl px-4">
+          <!-- Page introduction -->
+          <div class="mx-auto mb-10 max-w-2xl text-center">
+            <p class="eyebrow mb-4">Evangelism & Outreach</p>
+
+            <h1 class="h2 text-[clamp(2.6rem,6vw,4.5rem)]">
+              Evangelism <em class="text-red">Directory</em>
+            </h1>
+
+            <p
+              class="mx-auto mt-4 max-w-xl text-sm leading-7 text-navy/65 sm:text-base"
+            >
+              Every encounter is an opportunity to share the love of Christ.
+              Record the people you meet, their responses to the Gospel, and the
+              ministers who reached out to them.
+            </p>
+
+            <div class="mx-auto mt-6 h-1 w-16 rounded-full bg-red"></div>
+          </div>
+
+          <!-- Form -->
+          <div
+            id="success-message"
+            role="status"
+            aria-live="polite"
+            class="fixed left-1/2 top-5 z-50 w-[calc(100%-2rem)] max-w-md -translate-x-1/2 -translate-y-[150%] opacity-0 rounded-xl bg-[#123b59] px-5 py-4 text-center text-[#fffdf9] shadow-lg transition-all duration-300 ease-out pointer-events-none"
+          >
+            Thank you for visiting! Your details have been received.
+          </div>
+          <form
+            id="evangelism-form"
+            class="card space-y-9 bg-white p-5 shadow-sm sm:p-9 lg:p-11"
+          >
+            <!-- Person's details -->
+            <fieldset class="space-y-5">
+              <legend class="mb-5 w-full border-b border-navy/10 pb-4">
+                <span class="flex items-center gap-3">
+                  <span
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-red-soft font-display text-lg text-red"
+                    >01</span
+                  >
+                  <span>
+                    <strong class="block font-display text-xl text-navy">
+                      Person's Details
+                    </strong>
+                    <small class="text-xs text-navy/55">
+                      Information about the person you met.
+                    </small>
+                  </span>
+                </span>
+              </legend>
+
+              <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                <label class="lbl sm:col-span-2" for="personName">
+                  Full name
+                  <input
+                    class="inp"
+                    id="personName"
+                    name="personName"
+                    type="text"
+                    autocomplete="name"
+                    placeholder="Enter the person's name"
+                  />
+                </label>
+
+                <label class="lbl" for="phone">
+                  Phone number
+                  <input
+                    class="inp"
+                    id="phone"
+                    name="phone"
+                    type="tel"
+                    autocomplete="tel"
+                    placeholder="Phone number, if provided"
+                  />
+                </label>
+
+                <label class="lbl" for="address">
+                  Area / Location
+                  <input
+                    class="inp"
+                    id="address"
+                    name="address"
+                    type="text"
+                    placeholder="e.g. Oke-Owode, Ogbomoso"
+                  />
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- Evangelism record -->
+            <fieldset class="space-y-5">
+              <legend class="mb-5 w-full border-b border-navy/10 pb-4">
+                <span class="flex items-center gap-3">
+                  <span
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-bsoft font-display text-lg text-navy"
+                    >02</span
+                  >
+                  <span>
+                    <strong class="block font-display text-xl text-navy">
+                      Evangelism Record
+                    </strong>
+                    <small class="text-xs text-navy/55">
+                      Record when the encounter took place and who ministered.
+                    </small>
+                  </span>
+                </span>
+              </legend>
+
+              <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                <label class="lbl" for="evangelismDate">
+                  Date of evangelism <span class="text-red-700">*</span>
+                  <input
+                    class="inp"
+                    id="evangelismDate"
+                    name="evangelismDate"
+                    type="date"
+                    required
+                  />
+                </label>
+
+                <label class="lbl" for="ministerName">
+                  Name of minister <span class="text-red-700">*</span>
+                  <input
+                    class="inp"
+                    id="ministerName"
+                    name="ministerName"
+                    type="text"
+                    placeholder="Name of the minister"
+                    required
+                  />
+                </label>
+
+                <label class="lbl sm:col-span-2" for="decision">
+                  Decision / Response <span class="text-red-700">*</span>
+                  <select class="inp" id="decision" name="decision" required>
+                    <option value="">Select the person's response</option>
+                    <option value="Accepted Christ">Accepted Christ</option>
+                    <option value="Rededicated Life to Christ">
+                      Rededicated life to Christ
+                    </option>
+                    <option value="Interested in Knowing Christ">
+                      Interested in knowing Christ
+                    </option>
+                    <option value="Requested Follow-up">
+                      Requested follow-up
+                    </option>
+                    <option value="Not Ready to Decide">
+                      Not ready to decide
+                    </option>
+                    <option value="Declined">Declined</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </label>
+
+                <label class="lbl sm:col-span-2" for="notes">
+                  Additional notes
+                  <span class="mt-1 block font-normal text-navy/55">
+                    Any relevant details to help with follow-up (optional).
+                  </span>
+                  <textarea
+                    class="inp resize-y"
+                    id="notes"
+                    name="notes"
+                    rows="3"
+                    placeholder="Share any relevant details..."
+                  ></textarea>
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- Follow-up -->
+            <div
+              class="rounded-xl border border-navy/10 bg-[#fffdf9] p-4 sm:p-5"
+            >
+              <div class="flex items-start gap-3">
+                <span
+                  class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gsoft text-lg text-[#886d2e]"
+                >
+                  ♡
+                </span>
+                <div>
+                  <h2 class="font-display text-lg text-navy">
+                    The next step matters
+                  </h2>
+                  <p class="mt-1 text-sm leading-6 text-navy/65">
+                    A record can help the church follow up, offer encouragement,
+                    and support those who want to learn more about Christ.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Submit -->
+            <div class="border-t border-navy/10 pt-6">
+              <p class="mb-5 text-xs leading-6 text-navy/55">
+                Please ensure the details recorded are accurate and that any
+                contact information was shared willingly.
+              </p>
+
+              <button
+                class="btn btn-red flex w-full items-center justify-center gap-3 sm:ml-auto sm:w-auto"
+                type="submit"
+              >
+                Save evangelism record <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </form>
+
+          <p class="mt-7 text-center text-xs text-navy/50">
+            Maranatha Baptist Church, Ogbomoso
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzcwcHX7ODQiN5nB97g86jA3hS_mQYwCaIVJot0-llUMNYfWyuUik1MJp5-s8mb0_b-Kg/exec"
+      const evangelismForm = document.getElementById("evangelism-form");
+      const successMessage = document.getElementById("success-message");
+
+      // Default the date to today.
+      document.getElementById("evangelismDate").value =
+        new Date().toLocaleDateString("en-CA");
+
+      evangelismForm.addEventListener("submit", async (event) => {
+        event.preventDefault();
+
+        if (!evangelismForm.reportValidity()) return;
+
+        const formData = new FormData(evangelismForm);
+        const dataObject = Object.fromEntries(formData.entries());
+
+        console.log(dataObject);
+        try {
+          const response = await fetch(SCRIPT_URL, {
+            method: "POST",
+            // Using text/plain prevents browser CORS preflight blocks with Google Apps Script
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify(dataObject),
+          });
+
+          const result = await response.json();
+          if (result.status === "success") {
+            successMessage.classList.remove("-translate-y-[150%]", "opacity-0");
+            successMessage.classList.add("translate-y-0", "opacity-100");
+
+            setTimeout(() => {
+              evangelismForm.reset();
+              document.getElementById("evangelismDate").value =
+                new Date().toLocaleDateString("en-CA");
+              successMessage.classList.remove("translate-y-0", "opacity-100");
+              successMessage.classList.add("-translate-y-[150%]", "opacity-0");
+            }, 5000);
+          } else {
+            successMessage.classList.remove("-translate-y-[150%]", "opacity-0");
+            successMessage.classList.add("translate-y-0", "opacity-100");
+            successMessage.classList.innerText = "Error: " + result.message;
+          }
+        } catch (error) {
+          successMessage.classList.innerText =
+            "Network error: " + error.message;
+        }
+      });
+    </script>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
