@@ -76,7 +76,7 @@
             id="mainNav"
             class="hidden absolute left-0 right-0 top-20.75 bg-cream px-5 py-4.5 gap-0.75 shadow-[0_20px_30px_rgba(18,59,89,0.1)] lg:flex! lg:static lg:bg-transparent lg:p-0 lg:shadow-none lg:items-center lg:gap-px [&>a]:rounded-[10px] [&>a]:text-muted [&>a]:text-[0.78rem] [&>a]:p-3 [&>a]:transition [&>a:hover]:bg-bsoft [&>a:hover]:text-navy lg:[&>a]:px-2.5 lg:[&>a]:py-2"
           >
-            <a href="#home">Home</a><a href="#about">About</a
+            <a href="#home">Home</a><a href="about.html">About</a
             ><a href="#sermons">Sermons</a><a href="#ministries">Ministries</a
             ><a href="#events">Events</a><a href="#visit">Plan a Visit</a
             ><a href="#giving">Give</a>
@@ -830,6 +830,7 @@
               </div>
               <!-- <a class="tlink" href="#events">View all events <span>→</span></a> -->
             </div>
+            <span class="tag mb-3 text-lg">UPCOMING EVENTS IN <span id="current-month"></span></span>
             <div class="grid gap-3 lg:gap-3.75">
               <article
                 class="reveal group bg-white card grid grid-cols-[70px_1fr_auto] lg:grid-cols-[90px_1fr_auto] items-center gap-4.5 p-5 lg:px-6.25 lg:py-5.5 transition duration-300 hover:translate-x-1.25 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
@@ -852,11 +853,9 @@
                     >Sundays · 9:00 AM · Main auditorium</small
                   >
                 </div>
-                <!-- <a
-                  href="#visit"
-                  class="w-7.75 h-7.75 rounded-full border border-line text-red flex items-center justify-center transition group-hover:bg-red group-hover:border-red group-hover:text-white"
-                  >→</a
-                > -->
+                <div class="h-full">
+                  <span class="bg-red-soft text-red rounded-4xl px-2 py-1 text-[0.6rem]">Recurring</span>
+                </div>
               </article>
               <article
                 class="reveal group bg-white card grid grid-cols-[70px_1fr_auto] lg:grid-cols-[90px_1fr_auto] items-center gap-4.5 p-5 lg:px-6.25 lg:py-5.5 transition duration-300 hover:translate-x-1.25 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
@@ -877,6 +876,9 @@
                   <small class="text-muted text-[0.6rem]"
                     >Wednesdays · 5:30 PM · Main auditorium</small
                   >
+                </div>
+                <div class="h-full">
+                  <span class="bg-red-soft text-red rounded-4xl px-2 py-1 text-[0.6rem]">Recurring</span>
                 </div>
                 <!-- <a
                   href="#visit"
@@ -904,11 +906,78 @@
                     >First day of the month · 5:00 PM · Main auditorium</small
                   >
                 </div>
-                <!-- <a
-                  href="#visit"
-                  class="w-7.75 h-7.75 rounded-full border border-line text-red flex items-center justify-center transition group-hover:bg-red group-hover:border-red group-hover:text-white"
-                  >→</a
-                > -->
+                <div class="h-full">
+                  <span class="bg-red-soft text-red rounded-4xl px-2 py-1 text-[0.6rem]">Recurring</span>
+                </div>
+              </article>
+               <article
+                class="reveal group bg-white card grid grid-cols-[70px_1fr_auto] lg:grid-cols-[90px_1fr_auto] items-center gap-4.5 p-5 lg:px-6.25 lg:py-5.5 transition duration-300 hover:translate-x-1.25 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
+              >
+                <div
+                  class="flex flex-col items-center justify-center text-center rounded-xl min-h-18 lg:min-h-20.5 bg-gsoft text-black font-extrabold"
+                >
+                  <!-- <img class="rounded-xl" src="./assets/ppa.jpeg" alt="PPA"> -->
+                   <span>20TH</span>
+                   <span>DEC</span>
+                </div>
+                <div>
+                  <span class="tag">SPECIAL SERVICE</span>
+                  <h3 class="font-display text-[1.35rem] mt-1.25 mb-1.75">
+                    Christmas Carol
+                  </h3>
+                  <p class="text-[0.73rem] leading-[1.45] mb-1.75">
+                    <!-- A powerful moment of corporate prayer where we lift our burdens, celebrate victories, and experience God's presence together. -->
+                  </p>
+                  <!-- <small class="text-muted text-[0.6rem]"
+                    >20th December, 2026 · Main auditorium</small
+                  > -->
+                </div>
+              </article>
+               <article
+                class="reveal group bg-white card grid grid-cols-[70px_1fr_auto] lg:grid-cols-[90px_1fr_auto] items-center gap-4.5 p-5 lg:px-6.25 lg:py-5.5 transition duration-300 hover:translate-x-1.25 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
+              >
+                <div
+                  class="flex flex-col items-center justify-center text-center rounded-xl min-h-18 lg:min-h-20.5 bg-red-soft text-black font-extrabold"
+                >
+                  <img class="rounded-xl" src="./assets/mercy-cry.jpeg" alt="PPA">
+                   <!-- <span>28 -30</span>
+                   <span>DEC</span> -->
+                </div>
+                <div>
+                  <span class="tag">3 days end of the year fasting and prayer </span>
+                  <h3 class="font-display text-[1.35rem] mt-1.25 mb-1.75">
+                    Mercy Cry 2.0
+                  </h3>
+                  <p class="text-[0.73rem] leading-[1.45] mb-1.75">
+                    <!-- A powerful moment of corporate prayer where we lift our burdens, celebrate victories, and experience God's presence together. -->
+                  </p>
+                  <small class="text-muted text-[0.6rem]"
+                    >28 - 30th December, 2026 · 5:00PM Daily · Main auditorium</small
+                  >
+                </div>
+              </article>
+              <article
+                class="reveal group bg-white card grid grid-cols-[70px_1fr_auto] lg:grid-cols-[90px_1fr_auto] items-center gap-4.5 p-5 lg:px-6.25 lg:py-5.5 transition duration-300 hover:translate-x-1.25 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
+              >
+                <div
+                  class="flex flex-col items-center justify-center text-center rounded-xl min-h-18 lg:min-h-20.5 bg-gsoft text-black font-extrabold"
+                >
+                  <!-- <img class="rounded-xl" src="./assets/ppa.jpeg" alt="PPA"> -->
+                   <span>31ST</span>
+                   <span>DEC</span>
+                </div>
+                <div>
+                  <span class="tag">SERVICE</span>
+                  <h3 class="font-display text-[1.35rem] mt-1.25 mb-1.75">
+                    Cross Over Service
+                  </h3>
+                  <p class="text-[0.73rem] leading-[1.45] mb-1.75">
+                    <!-- A powerful moment of corporate prayer where we lift our burdens, celebrate victories, and experience God's presence together. -->
+                  </p>
+                  <!-- <small class="text-muted text-[0.6rem]"
+                    >20th December, 2026 · Main auditorium</small
+                  > -->
+                </div>
               </article>
             </div>
           </div>
@@ -1209,7 +1278,7 @@
           >
             Church
           </h4>
-          <a href="#about">About us</a><a href="#beliefs">What we believe</a
+          <a href="about.html">About us</a><a href="#beliefs">What we believe</a
           ><a href="#sermons">Sermons</a><a href="#ministries">Ministries</a>
         </div>
         <div
@@ -1256,6 +1325,8 @@
     ></div>
 
     <script>
+      const currentMonth = new Date().toLocaleString('default', { month: 'long' }).toLocaleUpperCase();
+      document.getElementById('current-month').textContent = currentMonth;
       const $ = (s, r = document) => r.querySelector(s),
         $$ = (s, r = document) => [...r.querySelectorAll(s)];
       const toast = (m) => {
