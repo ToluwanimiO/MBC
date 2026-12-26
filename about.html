@@ -248,14 +248,98 @@
 
           <div class="mt-12 grid items-start gap-10 md:grid-cols-2 md:gap-14">
             <div class="overflow-hidden rounded-xl bg-white shadow-sm">
-              <div class="aspect-[5/3] bg-[#e8ded2]">
+              <div class="aspect-[5/3] bg-white pt-10">
                 <!-- Replace with an archival church photograph -->
-                <img
-                  src="/images/church-history.jpg"
-                  alt="Historic photograph of the church"
-                  class="h-full w-full object-cover"
-                  loading="lazy"
-                />
+                <section>
+  <div class="mx-auto max-w-6xl px-5 sm:px-8">
+    <!-- Before-and-after slider -->
+    <div
+      id="church-building-slider"
+      class="group relative mx-auto aspect-[4/3] max-h-[650px] w-full max-w-5xl select-none overflow-hidden rounded-2xl bg-[#123b59] shadow-xl sm:aspect-[16/9]"
+      style="--reveal: 50%;"
+    >
+      <!-- New building: full background -->
+      <img
+        src="./assets/church-new.jpeg"
+        alt="New church building"
+        class="pointer-events-none absolute inset-0 h-full w-full object-cover"
+        draggable="false"
+      />
+
+      <!-- New building label -->
+      <div
+        class="pointer-events-none absolute bottom-0 right-0 z-10 bg-[#123b59]/85 px-4 py-3 text-right text-xs font-semibold uppercase tracking-[0.15em] text-white backdrop-blur-sm sm:px-6 sm:py-4 sm:text-sm"
+      >
+        New Building
+      </div>
+
+      <!-- Old building: clipped to the left side -->
+      <div
+        id="old-building-layer"
+        class="absolute inset-0 z-20 overflow-hidden"
+        style="clip-path: inset(0 calc(100% - var(--reveal)) 0 0);"
+      >
+        <img
+          src="./assets/church-old.jpeg"
+          alt="Old church building"
+          class="pointer-events-none absolute inset-0 h-full w-full max-w-none object-cover"
+          draggable="false"
+        />
+
+        <!-- Old building label -->
+        <div
+          class="pointer-events-none absolute bottom-0 left-0 bg-[#b5121b]/90 px-4 py-3 text-xs font-semibold uppercase tracking-[0.15em] text-white backdrop-blur-sm sm:px-6 sm:py-4 sm:text-sm"
+        >
+          Old Building
+        </div>
+      </div>
+
+      <!-- Draggable divider -->
+      <div
+        id="building-divider"
+        class="absolute bottom-0 top-0 z-30 w-1 -translate-x-1/2 cursor-ew-resize bg-white shadow-[0_0_12px_rgba(0,0,0,0.25)]"
+        style="left: var(--reveal);"
+        role="slider"
+        aria-label="Reveal the new church building"
+        aria-valuemin="0"
+        aria-valuemax="100"
+        aria-valuenow="50"
+        tabindex="0"
+      >
+        <div
+          class="absolute left-1/2 top-1/2 flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-white bg-[#b5121b] text-white shadow-lg transition-transform group-hover:scale-110"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            class="h-5 w-5"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="m8 5-7 7 7 7M16 5l7 7-7 7"
+            />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Touch and mouse interaction surface -->
+      <div
+        id="building-slider-control"
+        class="absolute inset-0 z-40 cursor-ew-resize touch-pan-y"
+        aria-hidden="true"
+      ></div>
+    </div>
+
+    <p class="mt-5 text-center text-xs text-[#707277]">
+      <span class="mr-1 inline-block text-[#b5121b]">↔</span>
+      Drag the slider to compare the old and new buildings
+    </p>
+  </div>
+</section>
               </div>
 
               <div class="p-6 md:p-8">
@@ -862,6 +946,65 @@
        VANILLA JAVASCRIPT
   ====================================================== -->
     <script>
+      (() => {
+    const slider = document.getElementById("church-building-slider");
+    const divider = document.getElementById("building-divider");
+    const control = document.getElementById("building-slider-control");
+
+    if (!slider || !divider || !control) return;
+
+    let dragging = false;
+
+    function setReveal(clientX) {
+      const rect = slider.getBoundingClientRect();
+      const percentage = Math.max(
+        0,
+        Math.min(100, ((clientX - rect.left) / rect.width) * 100)
+      );
+
+      slider.style.setProperty("--reveal", `${percentage}%`);
+      divider.setAttribute("aria-valuenow", Math.round(percentage));
+    }
+
+    control.addEventListener("pointerdown", (event) => {
+      dragging = true;
+      control.setPointerCapture(event.pointerId);
+      setReveal(event.clientX);
+    });
+
+    control.addEventListener("pointermove", (event) => {
+      if (dragging) setReveal(event.clientX);
+    });
+
+    control.addEventListener("pointerup", () => {
+      dragging = false;
+    });
+
+    control.addEventListener("pointercancel", () => {
+      dragging = false;
+    });
+
+    divider.addEventListener("keydown", (event) => {
+      const current = parseFloat(
+        getComputedStyle(slider).getPropertyValue("--reveal")
+      );
+      const step = event.shiftKey ? 10 : 2;
+      let next = current;
+
+      if (event.key === "ArrowLeft") next -= step;
+      else if (event.key === "ArrowRight") next += step;
+      else if (event.key === "Home") next = 0;
+      else if (event.key === "End") next = 100;
+      else return;
+
+      event.preventDefault();
+      slider.style.setProperty(
+        "--reveal",
+        `${Math.max(0, Math.min(100, next))}%`
+      );
+      divider.setAttribute("aria-valuenow", Math.round(next));
+    });
+  })();
       // Current year in the footer
       // document.getElementById("currentYear").textContent =
       //   new Date().getFullYear();
