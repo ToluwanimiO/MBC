@@ -946,6 +946,20 @@
        VANILLA JAVASCRIPT
   ====================================================== -->
     <script>
+      const $ = (s, r = document) => r.querySelector(s),
+        $$ = (s, r = document) => [...r.querySelectorAll(s)];
+      $("#menuToggle").onclick = () => {
+        const n = $("#mainNav");
+        n.classList.toggle("hidden");
+        n.classList.toggle("grid");
+      };
+      $$("#mainNav a").forEach(
+        (a) =>
+          (a.onclick = () => {
+            $("#mainNav").classList.add("hidden");
+            $("#mainNav").classList.remove("grid");
+          }),
+      );
       (() => {
     const slider = document.getElementById("church-building-slider");
     const divider = document.getElementById("building-divider");
