@@ -1027,11 +1027,11 @@
       // Replace the monthly theme content manually when the church announces it.
       const now = new Date();
 
-      document.getElementById("monthLabel").textContent =
-        new Intl.DateTimeFormat("en", {
-          month: "long",
-          year: "numeric",
-        }).format(now);
+      // document.getElementById("monthLabel").textContent =
+      //   new Intl.DateTimeFormat("en", {
+      //     month: "long",
+      //     year: "numeric",
+      //   }).format(now);
 
       // Pastor biography modal
       const bioModal = document.getElementById("bioModal");
@@ -1041,7 +1041,6 @@
       const closeBioFooterButton = document.getElementById("closeBioFooter");
 
       let previousFocus = null;
-
       function openBio() {
         previousFocus = document.activeElement;
 
