@@ -76,7 +76,7 @@
             id="mainNav"
             class="hidden absolute left-0 right-0 top-20.75 bg-cream px-5 py-4.5 gap-0.75 shadow-[0_20px_30px_rgba(18,59,89,0.1)] lg:flex! lg:static lg:bg-transparent lg:p-0 lg:shadow-none lg:items-center lg:gap-px [&>a]:rounded-[10px] [&>a]:text-muted [&>a]:text-[0.78rem] [&>a]:p-3 [&>a]:transition [&>a:hover]:bg-bsoft [&>a:hover]:text-navy lg:[&>a]:px-2.5 lg:[&>a]:py-2"
           >
-            <a href="#home">Home</a><a href="#about">About</a
+            <a href="#home">Home</a><a href="about.html">About</a
             ><a href="#sermons">Sermons</a><a href="#ministries">Ministries</a
             ><a href="#events">Events</a><a href="#visit">Plan a Visit</a
             ><a href="#giving">Give</a>
@@ -561,16 +561,16 @@
               class="reveal group grid lg:grid-cols-[1.25fr_0.75fr] bg-navy card text-white overflow-hidden"
             >
               <div
-                class="relative overflow-hidden min-h-72.5 lg:min-h-117.5" onclick="playVideo(this, '032pUapJe-w')"
+                class="relative overflow-hidden min-h-72.5 lg:min-h-117.5" onclick="playVideo(this, 'XKvM0wH2LbQ')"
               >
-                <picture class="block w-full h-full">
+                <picture class="block w-full h-full md:h-52">
                   <source
                     media="(min-width: 768px)"
-                    srcset="./assets/miracleMore.png"
+                    srcset="./assets/sermon.jpeg"
                   />
                   <img
-                    class="w-full h-full transition duration-700 group-hover:scale-[1.06]"
-                    src="./assets/IMG-20261121-WA0067.jpg"
+                    class="w-full transition duration-700 group-hover:scale-[1.06]"
+                    src="./assets/sermon.jpeg"
                     alt="Pastor speaking during a church service"
                   />
                 </picture>
@@ -595,16 +595,16 @@
                 <h3
                   class="font-display tracking-[-0.06em] text-[clamp(2.2rem,6vw,3.8rem)] my-3.75"
                 >
-                  Miracle<br /><em
+                  Immanuel<br /><em
                     class="text-[#f2d5d4]! italic font-medium"
-                    >of More.</em
+                    ></em
                   >
                 </h3>
-                <p
+                <!-- <p
                   class="text-white/68! text-[0.82rem] mb-5.5 max-w-100"
                 >
                   A message about the miracle of more.
-                </p>
+                </p> -->
                 <div class="flex items-center gap-2.5 mb-5.75">
                   <div
                     class="w-10.5 h-10.5 shrink-0 rounded-full overflow-hidden border border-white/35 bg-bsoft"
@@ -626,12 +626,12 @@
                   </div>
                 </div>
                 <div class="flex flex-wrap items-center gap-4">
-                  <a href="https://www.youtube.com/watch?v=032pUapJe-w" target="_blank">
+                  <a href="https://www.youtube.com/live/XKvM0wH2LbQ?si=E1kFWiZAIR4x2gK3" target="_blank">
                     <button type="button" class="btn btn-red">
                       Watch message <span>▶</span>
                     </button>
                   </a>
-                  <a href="https://web.telegram.org/k/#@mbc_ogbomoso" target="_blank">
+                  <a href="https://web.telegram.org/k/#@FieryNation" target="_blank">
                      <button
                       type="button"
                       class="bg-transparent text-white text-[0.7rem]"
@@ -830,6 +830,7 @@
               </div>
               <!-- <a class="tlink" href="#events">View all events <span>→</span></a> -->
             </div>
+            <span class="tag mb-3 text-lg">UPCOMING EVENTS IN <span id="current-month"></span></span>
             <div class="grid gap-3 lg:gap-3.75">
               <article
                 class="reveal group bg-white card grid grid-cols-[70px_1fr_auto] lg:grid-cols-[90px_1fr_auto] items-center gap-4.5 p-5 lg:px-6.25 lg:py-5.5 transition duration-300 hover:translate-x-1.25 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
@@ -837,7 +838,7 @@
                 <div
                   class="flex flex-col items-center justify-center text-center rounded-xl min-h-18 lg:min-h-20.5 bg-red-soft text-red"
                 >
-                  <img class="rounded-xl" src="./assets/scent.jpeg" alt="Church flier">
+                  <img class="rounded-xl" src="./assets/sunday.jpeg" alt="Church flier">
                 </div>
                 <div>
                   <span class="tag">Church-wide</span>
@@ -852,11 +853,9 @@
                     >Sundays · 9:00 AM · Main auditorium</small
                   >
                 </div>
-                <!-- <a
-                  href="#visit"
-                  class="w-7.75 h-7.75 rounded-full border border-line text-red flex items-center justify-center transition group-hover:bg-red group-hover:border-red group-hover:text-white"
-                  >→</a
-                > -->
+                <div class="h-full">
+                  <span class="bg-red-soft text-red rounded-4xl px-2 py-1 text-[0.6rem]">Recurring</span>
+                </div>
               </article>
               <article
                 class="reveal group bg-white card grid grid-cols-[70px_1fr_auto] lg:grid-cols-[90px_1fr_auto] items-center gap-4.5 p-5 lg:px-6.25 lg:py-5.5 transition duration-300 hover:translate-x-1.25 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
@@ -877,6 +876,9 @@
                   <small class="text-muted text-[0.6rem]"
                     >Wednesdays · 5:30 PM · Main auditorium</small
                   >
+                </div>
+                <div class="h-full">
+                  <span class="bg-red-soft text-red rounded-4xl px-2 py-1 text-[0.6rem]">Recurring</span>
                 </div>
                 <!-- <a
                   href="#visit"
@@ -904,11 +906,55 @@
                     >First day of the month · 5:00 PM · Main auditorium</small
                   >
                 </div>
-                <!-- <a
-                  href="#visit"
-                  class="w-7.75 h-7.75 rounded-full border border-line text-red flex items-center justify-center transition group-hover:bg-red group-hover:border-red group-hover:text-white"
-                  >→</a
-                > -->
+                <div class="h-full">
+                  <span class="bg-red-soft text-red rounded-4xl px-2 py-1 text-[0.6rem]">Recurring</span>
+                </div>
+              </article>
+               <article
+                class="reveal group bg-white card grid grid-cols-[70px_1fr_auto] lg:grid-cols-[90px_1fr_auto] items-center gap-4.5 p-5 lg:px-6.25 lg:py-5.5 transition duration-300 hover:translate-x-1.25 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
+              >
+                <div
+                  class="flex flex-col items-center justify-center text-center rounded-xl min-h-18 lg:min-h-20.5 bg-red-soft text-black font-extrabold"
+                >
+                  <img class="rounded-xl" src="./assets/mercy-cry.jpeg" alt="PPA">
+                   <!-- <span>28 -30</span>
+                   <span>DEC</span> -->
+                </div>
+                <div>
+                  <span class="tag">3 days end of the year fasting and prayer </span>
+                  <h3 class="font-display text-[1.35rem] mt-1.25 mb-1.75">
+                    Mercy Cry 2.0
+                  </h3>
+                  <p class="text-[0.73rem] leading-[1.45] mb-1.75">
+                    <!-- A powerful moment of corporate prayer where we lift our burdens, celebrate victories, and experience God's presence together. -->
+                  </p>
+                  <small class="text-muted text-[0.6rem]"
+                    >28 - 30th December, 2026 · 5:00PM Daily · Main auditorium</small
+                  >
+                </div>
+              </article>
+              <article
+                class="reveal group bg-white card grid grid-cols-[70px_1fr_auto] lg:grid-cols-[90px_1fr_auto] items-center gap-4.5 p-5 lg:px-6.25 lg:py-5.5 transition duration-300 hover:translate-x-1.25 hover:shadow-[0_20px_60px_rgba(18,59,89,0.12)]"
+              >
+                <div
+                  class="flex flex-col items-center justify-center text-center rounded-xl min-h-18 lg:min-h-20.5 bg-gsoft text-black font-extrabold"
+                >
+                  <!-- <img class="rounded-xl" src="./assets/ppa.jpeg" alt="PPA"> -->
+                   <span>31ST</span>
+                   <span>DEC</span>
+                </div>
+                <div>
+                  <span class="tag">SERVICE</span>
+                  <h3 class="font-display text-[1.35rem] mt-1.25 mb-1.75">
+                    Cross Over Service
+                  </h3>
+                  <p class="text-[0.73rem] leading-[1.45] mb-1.75">
+                    <!-- A powerful moment of corporate prayer where we lift our burdens, celebrate victories, and experience God's presence together. -->
+                  </p>
+                  <!-- <small class="text-muted text-[0.6rem]"
+                    >20th December, 2026 · Main auditorium</small
+                  > -->
+                </div>
               </article>
             </div>
           </div>
@@ -1041,7 +1087,122 @@
             </form>
           </div>
         </section>
+        <!-- Gallery Section -->
+<section id="gallery" class="bg-[#fffdf9] px-5 py-14 md:px-8 md:py-20">
+  <div class="mx-auto max-w-6xl">
 
+    <!-- Section Heading -->
+    <div class="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+      <div>
+        <p class="mb-2 text-xs font-semibold uppercase tracking-[0.25em] text-[#b5121b]">
+          Moments at Maranatha
+        </p>
+        <h2 class="font-serif text-3xl font-bold text-[#123b59] md:text-4xl">
+          Our Gallery
+        </h2>
+      </div>
+
+      <a
+        href="https://t.me/mbc_ogbomoso"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex w-fit items-center gap-2 text-sm font-semibold text-[#b5121b] transition hover:text-[#780d14]"
+      >
+        View More Photos
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          class="h-5 w-5"
+          aria-hidden="true"
+        >
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
+        </svg>
+      </a>
+    </div>
+
+    <!-- Photo Grid -->
+    <div class="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-5">
+
+      <!-- Featured Photo -->
+      <div class="col-span-2 row-span-2 overflow-hidden rounded-xl">
+        <img
+          src="./assets/gallery (5).jpg"
+          alt="Congregation worshipping together"
+          class="h-full min-h-64 w-full object-cover transition duration-500 hover:scale-105 md:min-h-80"
+          loading="lazy"
+        />
+      </div>
+
+      <!-- Photo 2 -->
+      <div class="overflow-hidden rounded-xl">
+        <img
+          src="./assets/gallery (1).jpg"
+          alt="A moment during church service"
+          class="h-40 w-full object-cover transition duration-500 hover:scale-105 sm:h-52"
+          loading="lazy"
+        />
+      </div>
+
+      <!-- Photo 3 -->
+      <div class="overflow-hidden rounded-xl">
+        <img
+          src="./assets/gallery (3).jpg"
+          alt="Church members sharing fellowship"
+          class="h-40 w-full object-cover transition duration-500 hover:scale-105 sm:h-52"
+          loading="lazy"
+        />
+      </div>
+
+      <!-- Photo 4 -->
+      <div class="overflow-hidden rounded-xl">
+        <img
+          src="./assets/gallery (4).jpg"
+          alt="Church youth gathering"
+          class="h-40 w-full object-cover transition duration-500 hover:scale-105 sm:h-52"
+          loading="lazy"
+        />
+      </div>
+
+      <!-- Photo 5 -->
+      <div class="overflow-hidden rounded-xl">
+        <img
+          src="./assets/gallery (2).jpg"
+          alt="A special event at Maranatha Baptist Church"
+          class="h-40 w-full object-cover object-top transition duration-500 hover:scale-105 sm:h-52"
+          loading="lazy"
+        />
+      </div>
+
+    </div>
+
+    <!-- Mobile View More Link -->
+    <div class="mt-8 text-center sm:hidden">
+      <a
+        href="https://t.me/mbc_ogbomoso"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-2 rounded-full bg-[#b5121b] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#780d14]"
+      >
+        View More Photos
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          class="h-4 w-4"
+          aria-hidden="true"
+        >
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
+        </svg>
+      </a>
+    </div>
+
+  </div>
+</section>
         <!-- Contact -->
         <!-- <section id="contact" class="sec bg-sand">
           <div class="wrap grid gap-11.25 sm:grid-cols-2">
@@ -1209,7 +1370,7 @@
           >
             Church
           </h4>
-          <a href="#about">About us</a><a href="#beliefs">What we believe</a
+          <a href="about.html">About us</a><a href="#beliefs">What we believe</a
           ><a href="#sermons">Sermons</a><a href="#ministries">Ministries</a>
         </div>
         <div
@@ -1256,6 +1417,8 @@
     ></div>
 
     <script>
+      const currentMonth = new Date().toLocaleString('default', { month: 'long' }).toLocaleUpperCase();
+      document.getElementById('current-month').textContent = currentMonth;
       const $ = (s, r = document) => r.querySelector(s),
         $$ = (s, r = document) => [...r.querySelectorAll(s)];
       const toast = (m) => {

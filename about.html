@@ -1,0 +1,1089 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>About Us | Maranatha Baptist Church, Ogbomoso</title>
+    <meta
+      name="description"
+      content="Discover the story, leadership, vision, and spiritual themes of Maranatha Baptist Church, Ogbomoso."
+    />
+
+    <!-- Tailwind CSS v4: browser CDN for development -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./dist/output.css" />
+
+    <style type="text/tailwindcss">
+      @theme {
+        --color-church-red: #b5121b;
+        --color-church-deep: #780d14;
+        --color-church-navy: #123b59;
+        --color-church-blue: #dcebf2;
+        --color-church-gray: #707277;
+        --color-church-cream: #fffdf9;
+        --color-church-sand: #f5f1eb;
+
+        --font-sans: "DM Sans", sans-serif;
+        --font-serif: "Playfair Display", serif;
+      }
+    </style>
+  </head>
+
+  <body class="bg-church-cream font-sans text-[#292929]">
+    <!-- Header -->
+    <header
+      class="bg-[rgba(255,253,249,0.92)] sticky top-0 z-30 transition-shadow"
+    >
+      <div class="wrap flex items-center justify-between h-20.75">
+        <a
+          href="index.html"
+          class="inline-flex items-center gap-2.5"
+          aria-label="Maranatha Baptist Church home"
+        >
+          <img
+            src="./assets/logo.png"
+            alt="Maranatha Baptist Church logo"
+            class="h-12.5 w-12 mix-blend-multiply object-contain"
+          />
+          <span>
+            <strong
+              class="block text-red font-display text-[1.05rem] tracking-[-0.03em] leading-none"
+              >Maranatha</strong
+            >
+            <small
+              class="block text-navy text-[0.5rem] font-bold tracking-widest mt-1 uppercase"
+              >Baptist Church, Ogbomoso</small
+            >
+          </span>
+        </a>
+        <nav
+          id="mainNav"
+          class="hidden absolute left-0 right-0 top-20.75 bg-cream px-5 py-4.5 gap-0.75 shadow-[0_20px_30px_rgba(18,59,89,0.1)] lg:flex! lg:static lg:bg-transparent lg:p-0 lg:shadow-none lg:items-center lg:gap-px [&>a]:rounded-[10px] [&>a]:text-muted [&>a]:text-[0.78rem] [&>a]:p-3 [&>a]:transition [&>a:hover]:bg-bsoft [&>a:hover]:text-navy lg:[&>a]:px-2.5 lg:[&>a]:py-2"
+        >
+          <a href="index.html">Home</a><a href="about.html">About</a
+          ><a href="index.html#sermons">Sermons</a
+          ><a href="index.html#ministries">Ministries</a
+          ><a href="index.html#events">Events</a
+          ><a href="index.html#visit">Plan a Visit</a
+          ><a href="index.html#giving">Give</a>
+          <a class="md:hidden" href="./first-timers.html">First Timers</a>
+        </nav>
+        <a
+          href="./first-timers.html"
+          class="hidden lg:inline-block bg-red text-white rounded-full text-[0.7rem] font-bold px-4.25 py-3"
+          >First Timers <span class="ml-1.75">→</span></a
+        >
+        <button
+          id="menuToggle"
+          type="button"
+          aria-label="Toggle navigation"
+          class="lg:hidden flex flex-col gap-1.25 p-1.75 bg-transparent"
+        >
+          <span class="bg-navy h-0.5 w-5.75"></span
+          ><span class="bg-navy h-0.5 w-5.75"></span
+          ><span class="bg-navy h-0.5 w-5.75"></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- =====================================================
+         ABOUT HERO
+    ====================================================== -->
+      <section
+        id="about"
+        class="relative isolate overflow-hidden bg-church-deep px-6 py-20 text-center text-white md:py-28"
+      >
+        <div
+          aria-hidden="true"
+          class="absolute -right-16 -top-20 -z-10 h-64 w-64 rounded-full border border-white/10"
+        ></div>
+        <div
+          aria-hidden="true"
+          class="absolute -bottom-28 -left-12 -z-10 h-72 w-72 rounded-full border border-white/10"
+        ></div>
+
+        <div class="mx-auto max-w-3xl">
+          <p
+            class="mb-5 text-xs font-semibold uppercase tracking-[0.3em] text-white/70"
+          >
+            Welcome to Maranatha
+          </p>
+
+          <h1 class="font-serif text-4xl font-bold leading-tight md:text-6xl">
+            About Our Church
+          </h1>
+
+          <div class="mx-auto my-6 h-1 w-16 rounded-full bg-[#d8ad78]"></div>
+
+          <p
+            class="mx-auto max-w-2xl text-sm leading-8 text-white/85 md:text-base"
+          >
+            A community of believers growing in Christ, walking together in
+            faith, and sharing the hope of the Gospel with our world.
+          </p>
+
+          <a
+            href="#our-story"
+            class="mt-8 inline-flex items-center gap-2 rounded-md border border-white/40 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white hover:text-church-deep"
+          >
+            Discover Our Story
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              class="h-4 w-4"
+              aria-hidden="true"
+            >
+              <path d="M12 5v14m-7-7 7 7 7-7" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- =====================================================
+         CHURCH INTRODUCTION
+    ====================================================== -->
+      <!-- <section class="px-5 py-16 md:px-8 md:py-24">
+        <div
+          class="mx-auto grid max-w-6xl items-center gap-10 md:grid-cols-2 md:gap-16"
+        >
+          <div class="relative">
+            <div
+              class="aspect-[5/4] overflow-hidden rounded-tl-[5rem] rounded-br-[5rem] bg-church-sand"
+            >
+              <img
+                src="/images/church-building.jpg"
+                alt="Maranatha Baptist Church building"
+                class="h-full w-full object-cover"
+                loading="lazy"
+              />
+            </div>
+
+            <div
+              class="absolute -bottom-5 right-5 rounded-lg bg-white px-5 py-4 shadow-lg md:right-8"
+            >
+              <p class="font-serif text-2xl font-bold text-church-red">
+                Maranatha
+              </p>
+              <p class="mt-1 text-xs text-church-gray">Come, Lord Jesus.</p>
+            </div>
+          </div>
+
+          <div class="pt-4 md:pt-0">
+            <p
+              class="mb-3 text-xs font-bold uppercase tracking-[0.25em] text-church-red"
+            >
+              Who We Are
+            </p>
+
+            <h2
+              class="font-serif text-3xl font-bold leading-tight text-church-navy md:text-4xl"
+            >
+              A People United by Faith
+            </h2>
+
+            <div class="my-6 h-1 w-14 rounded-full bg-church-red"></div>
+
+            <p class="text-sm leading-8 text-church-gray md:text-base">
+              Maranatha Baptist Church, Ogbomoso, is a community committed to
+              worshipping God, proclaiming the Gospel of Jesus Christ, teaching
+              the Word, and nurturing believers in their walk with Him.
+            </p>
+
+            <p class="mt-4 text-sm leading-8 text-church-gray md:text-base">
+              We believe that the church is called not only to gather in worship
+              but also to serve others, strengthen families, disciple believers,
+              and demonstrate the love of Christ in our community.
+            </p>
+
+            <a
+              href="#our-story"
+              class="mt-6 inline-flex items-center gap-2 font-semibold text-church-red transition hover:text-church-deep"
+            >
+              Learn about our history
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </section> -->
+
+      <!-- =====================================================
+         CHURCH HISTORY
+    ====================================================== -->
+      <section
+        id="our-story"
+        class="bg-church-sand px-5 py-16 md:px-8 md:py-24"
+      >
+        <div class="mx-auto max-w-6xl">
+          <div class="mx-auto max-w-2xl text-center">
+            <p
+              class="mb-3 text-xs font-bold uppercase tracking-[0.25em] text-church-red"
+            >
+              Our Story
+            </p>
+
+            <h2
+              class="font-serif text-3xl font-bold text-church-navy md:text-5xl"
+            >
+              Rooted in Faith, Growing in Grace
+            </h2>
+
+            <div class="mx-auto my-6 h-1 w-14 rounded-full bg-church-red"></div>
+
+            <p class="text-sm leading-8 text-church-gray md:text-base">
+              Every church has a story of faith, sacrifice, service, and the
+              faithfulness of God. This is ours.
+            </p>
+          </div>
+
+          <div class="mt-12 grid items-start gap-10 md:grid-cols-2 md:gap-14">
+            <div class="overflow-hidden rounded-xl bg-white shadow-sm">
+              <div class="aspect-[5/3] bg-white pt-10">
+                <!-- Replace with an archival church photograph -->
+                <section>
+  <div class="mx-auto max-w-6xl px-5 sm:px-8">
+    <!-- Before-and-after slider -->
+    <div
+      id="church-building-slider"
+      class="group relative mx-auto aspect-[4/3] max-h-[650px] w-full max-w-5xl select-none overflow-hidden rounded-2xl bg-[#123b59] shadow-xl sm:aspect-[16/9]"
+      style="--reveal: 50%;"
+    >
+      <!-- New building: full background -->
+      <img
+        src="./assets/church-new.jpeg"
+        alt="New church building"
+        class="pointer-events-none absolute inset-0 h-full w-full object-cover"
+        draggable="false"
+      />
+
+      <!-- New building label -->
+      <div
+        class="pointer-events-none absolute bottom-0 right-0 z-10 bg-[#123b59]/85 px-4 py-3 text-right text-xs font-semibold uppercase tracking-[0.15em] text-white backdrop-blur-sm sm:px-6 sm:py-4 sm:text-sm"
+      >
+        New Building
+      </div>
+
+      <!-- Old building: clipped to the left side -->
+      <div
+        id="old-building-layer"
+        class="absolute inset-0 z-20 overflow-hidden"
+        style="clip-path: inset(0 calc(100% - var(--reveal)) 0 0);"
+      >
+        <img
+          src="./assets/church-old.jpeg"
+          alt="Old church building"
+          class="pointer-events-none absolute inset-0 h-full w-full max-w-none object-cover"
+          draggable="false"
+        />
+
+        <!-- Old building label -->
+        <div
+          class="pointer-events-none absolute bottom-0 left-0 bg-[#b5121b]/90 px-4 py-3 text-xs font-semibold uppercase tracking-[0.15em] text-white backdrop-blur-sm sm:px-6 sm:py-4 sm:text-sm"
+        >
+          Old Building
+        </div>
+      </div>
+
+      <!-- Draggable divider -->
+      <div
+        id="building-divider"
+        class="absolute bottom-0 top-0 z-30 w-1 -translate-x-1/2 cursor-ew-resize bg-white shadow-[0_0_12px_rgba(0,0,0,0.25)]"
+        style="left: var(--reveal);"
+        role="slider"
+        aria-label="Reveal the new church building"
+        aria-valuemin="0"
+        aria-valuemax="100"
+        aria-valuenow="50"
+        tabindex="0"
+      >
+        <div
+          class="absolute left-1/2 top-1/2 flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-white bg-[#b5121b] text-white shadow-lg transition-transform group-hover:scale-110"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            class="h-5 w-5"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="m8 5-7 7 7 7M16 5l7 7-7 7"
+            />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Touch and mouse interaction surface -->
+      <div
+        id="building-slider-control"
+        class="absolute inset-0 z-40 cursor-ew-resize touch-pan-y"
+        aria-hidden="true"
+      ></div>
+    </div>
+
+    <p class="mt-5 text-center text-xs text-[#707277]">
+      <span class="mr-1 inline-block text-[#b5121b]">↔</span>
+      Drag the slider to compare the old and new buildings
+    </p>
+  </div>
+</section>
+              </div>
+
+              <div class="p-6 md:p-8">
+                <p
+                  class="text-xs font-bold uppercase tracking-[0.2em] text-church-red"
+                >
+                  Our Beginning
+                </p>
+
+                <h3 class="mt-3 font-serif text-2xl font-bold text-church-navy">
+                  Church Planting Service
+                </h3>
+
+                <p class="mt-4 text-sm leading-8 text-church-gray">
+                  The vision of planting a church had always been in the loins
+                  of Victory Baptist Church (our mother church) as the church
+                  began to grow and expand being the first church planted by The
+                  Glad Tidings Baptist Church, Ogbomoso (formerly known as
+                  Araromi Baptist Church). While Victory Baptist Church marked
+                  her 30th anniversary, the church scheduled a Church Planting
+                  exercise to commemorate her 30th anniversary. The church
+                  embarked on a witnessing Outreach (3 Day Crusade) along the
+                  Oke-Owode axis, Temidayo Community besides Best Legacy
+                  Colleges of Education on a landed property close to OC Filling
+                  Station along Ogbomoso—Iresa Apa express Road which started on
+                  April 21 and ended on April 24, 2021. To conclude the
+                  witnessing outreach, VBC planted this church on Sunday, April
+                  25, 2021, with a church planting service held at the Crusade
+                  ground. The VBC Church Pastor, Revd. Dr. Abraham Okunade
+                  preached from Acts 1:1-11. After which He declared this Church
+                  shall be called "MARANATHA BAPTIST CHURCH," and the name of
+                  the church will serve as a reminder in hears of all about the
+                  coming of the Lord. During the Church planting service, an
+                  anonymous person donated 20 plastic chairs to the church while
+                  the VBC WMU gave the church a dozen of English Baptist
+                  Hymnals.
+                </p>
+              </div>
+            </div>
+
+            <div class="pt-2 md:pt-5">
+              <div class="border-l-2 border-church-red pl-6">
+                <p
+                  class="text-xs font-bold uppercase tracking-[0.2em] text-church-red"
+                >
+                  Through the Years
+                </p>
+
+                <h3 class="mt-3 font-serif text-2xl font-bold text-church-navy">
+                  First Worship Service
+                </h3>
+
+                <p class="mt-4 text-xs leading-8 text-church-gray">
+                  Following after the Church Planting service held on April 25,
+                  2025 at the Crusade ground, the first worship service of
+                  Maranatha Baptist Church Oke-Owode Ogbomoso was held on May 2,
+                  2021 at Prof & Prof Mrs. Korede Funmilayo Osuolale House with
+                  8 people in attendance (5 Females, 2 Males & 1 Child), with
+                  the Family of Osuolale as the first members of the Church.
+                </p>
+
+                <h3 class="mt-3 font-serif text-2xl font-bold text-church-navy">
+                  Land Acquisition
+                </h3>
+
+                <p class="mt-4 text-xs leading-8 text-church-gray">
+                  The Church had always trusted God for a landed property not
+                  too far from Best Legacy College of Education. And when the
+                  time came to get a land. The Church was proposing the idea of
+                  getting about 2 plots, and the first place gotten was a bit
+                  far to the college. However, in the process of trying to get
+                  the said property, the church by divine providence was
+                  directed to the man who eventually introduced this acquired
+                  landed property to the church. Thereafter, within two weeks of
+                  faith and faith- driven prayers by the sacrifices and selfless
+                  giving of people, the acquired land property of 10 plots was
+                  gotten
+                </p>
+                <h3 class="mt-3 font-serif text-2xl font-bold text-church-navy">
+                  The Church Building Foundation Laying
+                </h3>
+
+                <p class="mt-4 text-xs leading-8 text-church-gray">
+                  The Foundation of the Church Teen’s auditorium (which is the
+                  present main auditorium) of about 150 seating capacity was
+                  laid on the first Sunday, January 2023 and dedicated upon
+                  completion on May 4, 2025 to the glory of God.
+                </p>
+                <h3 class="mt-3 font-serif text-2xl font-bold text-church-navy">
+                  Church Leadership & Transition
+                </h3>
+
+                <p class="mt-4 text-xs leading-8 text-church-gray">
+                  Sequel to the planting of MBC, Prof Korede Osuolale led the
+                  church from May – Dec, 2021 while Pastor Adebayo Obe (a
+                  student of NBTS) was posted by the mother church led the
+                  church till he graduated in May, 2024. In between his time of
+                  leadership, Pst David & Shalom stood in for him during his
+                  long vacation in 2022 & 2023, respectively. Revd. Dr.
+                  Oluwasogo Adegoke led the church from June till July, 2024
+                  when the current Pastor, Revd Olamide Samuel Ajao resumed as
+                  the first Full Time Resident Pastor of the church in July,
+                  2024 till Date
+                </p>
+              </div>
+
+              <div class="mt-8 rounded-lg border border-[#e5dcd3] bg-white p-6">
+                <p class="font-serif text-lg italic leading-8 text-church-navy">
+                  "Hitherto hath the LORD helped us."
+                </p>
+                <p
+                  class="mt-2 text-xs font-semibold uppercase tracking-widest text-church-gray"
+                >
+                  1 Samuel 7:12 (KJV)
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="mt-16!">
+            <h3
+              class="mt-3 text-center font-serif text-2xl font-bold text-church-navy"
+            >
+              Church Membership
+            </h3>
+
+            <p
+              class="border-l-2 border-church-red pl-6 mt-4 text-xs leading-8 text-church-gray"
+            >
+              The membership of the church which started with just a family (the
+              Osuolale’s) and a total of 8 persons has increased to an average
+              worshipers of 120 persons (both children & adults). Hitherto, our
+              story & journey had been a story of Grace and we look forward to
+              this handful numbers of people becoming a great number of men
+              raised and built as God's Envoys to the Nations. God has made this
+              assembly to be an Oasis of Grace, where men will find grace and
+              all necessary equipping for life, relevance and eternity. Amen.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+         MEET OUR SHEPHERD
+    ====================================================== -->
+      <section
+        id="our-shepherd"
+        class="overflow-hidden px-5 py-16 md:px-8 md:py-24"
+      >
+        <div class="mx-auto max-w-6xl">
+          <div class="mb-12 text-center">
+            <p
+              class="mb-3 text-xs font-bold uppercase tracking-[0.25em] text-church-red"
+            >
+              Our Leadership
+            </p>
+
+            <h2
+              class="font-serif text-3xl font-bold text-church-navy md:text-5xl"
+            >
+              Meet Our Shepherd
+            </h2>
+
+            <div class="mx-auto my-6 h-1 w-14 rounded-full bg-church-red"></div>
+
+            <p
+              class="mx-auto max-w-2xl text-sm leading-8 text-church-gray md:text-base"
+            >
+              Get to know the pastor entrusted with teaching God's Word,
+              nurturing our congregation, and guiding our church family.
+            </p>
+          </div>
+
+          <div class="grid items-center gap-10 md:grid-cols-2 md:gap-16">
+            <!-- Pastor's photograph -->
+            <div class="relative mx-auto w-full max-w-md">
+              <div
+                aria-hidden="true"
+                class="absolute -bottom-4 -right-4 h-full w-full rounded-tl-[8rem] rounded-br-[8rem] border-2 border-church-red/30"
+              ></div>
+
+              <div
+                class="relative aspect-[4/5] overflow-hidden rounded-tl-[8rem] rounded-br-[8rem] bg-church-sand"
+              >
+                <img
+                  src="./assets/Pastor Ajao.jpeg"
+                  alt="Pastor of Maranatha Baptist Church"
+                  class="h-full w-full object-cover object-top"
+                  loading="lazy"
+                />
+              </div>
+
+              <div
+                class="absolute -bottom-5 left-5 rounded-lg bg-white px-5 py-3 shadow-lg md:left-8"
+              >
+                <p
+                  class="text-xs font-semibold uppercase tracking-widest text-church-red"
+                >
+                  Our Lead Pastor
+                </p>
+              </div>
+            </div>
+
+            <!-- Short bio and actions -->
+            <div class="pt-4 md:pt-0">
+              <p
+                class="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-church-red"
+              >
+                A Servant of God
+              </p>
+
+              <h3
+                class="font-serif text-3xl font-bold leading-tight text-church-navy md:text-5xl"
+              >
+                Rev. Ajao Olamide
+              </h3>
+
+              <p class="mt-3 text-sm font-medium text-church-gray">
+                Pastor, Maranatha Baptist Church, Ogbomoso
+              </p>
+
+              <div class="my-6 h-1 w-14 rounded-full bg-church-red"></div>
+
+              <p class="text-sm leading-8 text-church-gray md:text-base">
+                Olamide Samuel, AJAO is a young passionate and vibrant pastor by
+                calling and training. Trained from the the prestigious Nigerian
+                Baptist Theological Seminary, Ogbomoso with a Master in Divinity
+                in Theology.
+              </p>
+
+              <p class="mt-4 text-sm leading-8 text-church-gray md:text-base">
+                He is an ordained Pastor of the Nigerian Baptist. Convention,
+                currently the Pastor of Maranatha Baptist Church Oke-Owode
+                Ogbomoso (English Speaking Church)
+              </p>
+
+              <div class="mt-8 flex flex-wrap items-center gap-3">
+                <button
+                  id="openBio"
+                  type="button"
+                  aria-haspopup="dialog"
+                  aria-controls="bioModal"
+                  class="inline-flex items-center gap-2 rounded-md bg-church-red px-5 py-3 text-sm font-semibold text-white transition hover:bg-church-deep focus:outline-none focus:ring-2 focus:ring-church-red focus:ring-offset-2"
+                >
+                  Read Full Bio
+                  <!-- <span aria-hidden="true">&nearr;</span> -->
+                </button>
+
+                <a
+                  href="https://www.instagram.com/ajao_olamide/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Pastor's Instagram profile"
+                  class="inline-flex h-11 w-11 items-center justify-center rounded-md border border-[#e5dcd3] text-church-navy transition hover:border-church-red hover:bg-church-red hover:text-white"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    class="h-5 w-5"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="5" />
+                    <circle cx="12" cy="12" r="4" />
+                    <circle
+                      cx="17.5"
+                      cy="6.5"
+                      r="1"
+                      fill="currentColor"
+                      stroke="none"
+                    />
+                  </svg>
+                </a>
+
+                <a
+                  href="https://www.facebook.com/ajao.olamide1/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Pastor's Facebook profile"
+                  class="inline-flex h-11 w-11 items-center justify-center rounded-md border border-[#e5dcd3] text-church-navy transition hover:border-church-red hover:bg-church-red hover:text-white"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    class="h-5 w-5"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M13.4 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.4-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8h3.3Z"
+                    />
+                  </svg>
+                </a>
+              </div>
+
+              <p class="mt-5 text-xs leading-6 text-church-gray">
+                Follow along for messages, ministry updates, and words of
+                encouragement.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Themes -->
+      <section id="themes" class="bg-[#fffdf9] px-5 py-12 md:py-16">
+        <div class="mx-auto max-w-6xl">
+          <div class="grid grid-cols-1 items-stretch gap-8 md:grid-cols-2">
+            <!-- Theme for the Year -->
+            <div class="flex flex-col">
+              <h2
+                class="mb-5 text-center font-serif text-2xl font-bold text-[#123b59]"
+              >
+                THEME FOR THE YEAR
+              </h2>
+
+              <div
+                class="flex flex-1 flex-col items-center justify-center rounded-2xl bg-[#f5f1eb] p-6 md:p-8"
+              >
+                <img
+                  src="./assets/theme-year.jpeg"
+                  alt="Maranatha Baptist Church theme for the year"
+                  class="h-auto w-full max-w-sm rounded-lg object-contain"
+                  loading="lazy"
+                />
+
+                <div
+                  class="mt-8 w-full max-w-sm border-t border-[#123b59]/15 pt-6 text-center"
+                >
+                  <p
+                    class="text-xs font-semibold uppercase tracking-[0.25em] text-[#b5121b]"
+                  >
+                    Our yearly focus
+                  </p>
+                  <p
+                    class="mt-3 font-serif text-xl leading-relaxed text-[#123b59]"
+                  >
+                    Growing together in faith, guided by God's Word.
+                  </p>
+                  <div
+                    class="mx-auto mt-5 h-1 w-12 rounded-full bg-[#b5121b]"
+                  ></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Theme for the Month -->
+            <div class="flex flex-col">
+              <h2
+                class="mb-5 text-center font-serif text-2xl font-bold text-[#123b59]"
+              >
+                THEME FOR THE MONTH
+              </h2>
+
+              <div
+                class="flex flex-1 items-center justify-center rounded-2xl bg-[#f5f1eb] p-4 md:p-6"
+              >
+                <img
+                  src="./assets/theme-month.jpeg"
+                  alt="Maranatha Baptist Church theme for the month"
+                  class="h-auto w-full max-w-sm rounded-lg object-contain"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+         WELCOME / PLAN A VISIT
+    ====================================================== -->
+      <!-- <section class="bg-church-sand px-5 py-16 md:px-8 md:py-20">
+        <div class="mx-auto max-w-4xl text-center">
+          <p
+            class="mb-3 text-xs font-bold uppercase tracking-[0.25em] text-church-red"
+          >
+            You Are Welcome Here
+          </p>
+
+          <h2
+            class="font-serif text-3xl font-bold text-church-navy md:text-5xl"
+          >
+            Come Worship With Us
+          </h2>
+
+          <div class="mx-auto my-6 h-1 w-14 rounded-full bg-church-red"></div>
+
+          <p
+            class="mx-auto max-w-2xl text-sm leading-8 text-church-gray md:text-base"
+          >
+            Whether you are visiting for the first time or looking for a church
+            family, we would be glad to welcome you to Maranatha Baptist Church.
+            Come and worship, learn God's Word, and grow with us.
+          </p>
+
+          <div class="mt-8 flex flex-wrap justify-center gap-3">
+            <a
+              href="index.html#visit"
+              class="rounded-md bg-church-red px-6 py-3 text-sm font-semibold text-white transition hover:bg-church-deep"
+            >
+              Plan Your Visit
+            </a>
+          </div>
+        </div>
+      </section> -->
+    </main>
+
+    <!-- Footer -->
+
+    <footer class="bg-navy-dark text-white pt-16.25">
+      <div
+        class="wrap grid gap-9.5 pb-13.75 sm:grid-cols-[1.6fr_1fr_1fr_1.2fr]"
+      >
+        <div>
+          <a href="index.html" class="inline-flex items-center gap-2.5"
+            ><img
+              src="./assets/logo.png"
+              alt="Maranatha Baptist Church logo"
+              class="h-12.5 w-12 mix-blend-multiply object-contain"
+            /><span
+              ><strong
+                class="block text-blush font-display text-[1.05rem] tracking-[-0.03em] leading-none"
+                >Maranatha</strong
+              ><small
+                class="block text-white/60 text-[0.5rem] font-bold tracking-widest mt-1 uppercase"
+                >Baptist Church, Ogbomoso</small
+              ></span
+            ></a
+          >
+          <p class="text-white/60! font-display text-base my-5.25 max-w-65">
+            Oasis of Grace. Raising and building people as God’s envoys to the
+            nations.
+          </p>
+          <div
+            class="flex gap-2 [&>a]:w-7.5 [&>a]:h-7.5 [&>a]:rounded-full text-white/70 [&>a]:text-[0.61rem] [&>a]:flex [&>a]:items-center [&>a]:justify-center"
+          >
+            <a
+              href="https://www.facebook.com/share/1KKwNtuCkg/"
+              target="_blank"
+              aria-label="Facebook"
+              ><img src="./assets/facebook.png" alt="Facebook" /></a
+            ><a
+              href="https://www.instagram.com/mbc_ogbomoso/"
+              target="_blank"
+              aria-label="Instagram"
+              ><img src="./assets/insta.png" alt="Instagram" /></a
+            ><a
+              href="https://www.youtube.com/@mbc_ogbomoso"
+              target="_blank"
+              aria-label="YouTube"
+              ><img src="./assets/youtube.png" alt="YouTube"
+            /></a>
+            <!-- <a href="https://wa.me/2348000000000" target="_blank" aria-label="WhatsApp">◉</a> -->
+          </div>
+        </div>
+        <div
+          class="flex flex-col gap-2.75 [&>a]:text-white/60 [&>a]:text-[0.7rem] [&>a:hover]:text-blush"
+        >
+          <h4
+            class="text-blush text-[0.63rem] tracking-[0.15em] mb-1.75 uppercase"
+          >
+            Church
+          </h4>
+          <a href="about.html">About us</a
+          ><a href="index.html#beliefs">What we believe</a
+          ><a href="index.html#sermons">Sermons</a
+          ><a href="index.html#ministries">Ministries</a>
+        </div>
+        <div
+          class="flex flex-col gap-2.75 [&>a]:text-white/60 [&>a]:text-[0.7rem] [&>a:hover]:text-blush"
+        >
+          <h4
+            class="text-blush text-[0.63rem] tracking-[0.15em] mb-1.75 uppercase"
+          >
+            FORMS
+          </h4>
+          <a href="./first-timers.html">First Timers</a
+          ><a href="./membership.html">Membership</a
+          ><a href="./evangelism.html">Evangelism Directory</a>
+        </div>
+        <div
+          class="flex flex-col gap-2.75 [&>p]:text-white/60 [&>p]:text-[0.7rem]"
+        >
+          <h4
+            class="text-blush text-[0.63rem] tracking-[0.15em] mb-1.75 uppercase"
+          >
+            Join us
+          </h4>
+          <strong class="text-white text-[0.7rem]">Sunday services</strong>
+          <p>8:00 AM</p>
+          <p>Ogbomoso, Oyo State, Nigeria</p>
+          <a
+            class="text-white/60 text-[0.7rem] hover:text-blush"
+            href="index.html#visit"
+            >Get directions →</a
+          >
+        </div>
+      </div>
+      <div
+        class="wrap flex justify-between border-t border-white/[0.14] text-white/40 text-[0.58rem] pt-4.5 pb-5.5"
+      >
+        <span>© 2026 Maranatha Baptist Church, Ogbomoso.</span
+        ><span>Godliness · Excellence · Faithfulness · Love</span>
+      </div>
+    </footer>
+
+    <!-- =====================================================
+       FULL BIOGRAPHY MODAL
+  ====================================================== -->
+    <div
+      id="bioModal"
+      class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 p-4 backdrop-blur-sm"
+      aria-hidden="true"
+    >
+      <section
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="bioTitle"
+        tabindex="-1"
+        class="relative max-h-[85vh] w-full max-w-2xl overflow-y-auto rounded-xl bg-church-cream p-6 shadow-2xl md:p-10"
+      >
+        <button
+          id="closeBio"
+          type="button"
+          aria-label="Close biography"
+          class="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-full text-2xl text-church-gray transition hover:bg-church-sand hover:text-church-red"
+        >
+          &times;
+        </button>
+
+        <p
+          class="mb-3 pr-10 text-xs font-bold uppercase tracking-[0.2em] text-church-red"
+        >
+          Meet Our Shepherd
+        </p>
+
+        <h2
+          id="bioTitle"
+          class="pr-8 font-serif text-3xl font-bold text-church-navy md:text-4xl"
+        >
+          Rev. Ajao Olamide
+        </h2>
+
+        <p class="mt-2 text-sm text-church-gray">
+          Pastor, Maranatha Baptist Church, Ogbomoso
+        </p>
+
+        <div class="my-6 h-1 w-14 rounded-full bg-church-red"></div>
+
+        <div class="space-y-4 text-sm leading-8 text-church-gray md:text-base">
+          <p>
+            Olamide Samuel, AJAO is a young passionate and vibrant pastor by
+            calling and training. Trained from the the prestigious Nigerian
+            Baptist Theological Seminary, Ogbomoso with a Master in Divinity in
+            Theology.
+          </p>
+
+          <p>
+            He is an ordained Pastor of the Nigerian Baptist. Convention,
+            currently the Pastor of Maranatha Baptist Church Oke-Owode Ogbomoso
+            (English Speaking Church)
+          </p>
+
+          <p>
+            He is called with a passion to build a New Testament driven &
+            complaint church in life, doctrine and practice. He has a bias for
+            Youths & Young Adults with a special interest in Discipleship,
+            Leadership Development & Deployment. His undying Passion for Revival
+            of the Church and Global Transformation is captured in his quest in
+            raising a FIERY NATION — New Breed of Believers, Engulfed, Consumed
+            & Sold-Out with a Fiery & Blazing Passion for God.
+          </p>
+          <p>
+            His Life quest is in Pursuit of Christ's Person, Presence & Power.
+          </p>
+          <p>
+            He is married to Temitope Mercy Ajao and the union is blessed with
+            Children, TiJesunimi & JesuTomi
+          </p>
+        </div>
+
+        <!-- <div class="mt-8 border-t border-[#e5dcd3] pt-5">
+          <p class="font-serif text-lg italic text-church-navy">
+            "But we will give ourselves continually to prayer, and to the
+            ministry of the word."
+          </p>
+          <p
+            class="mt-2 text-xs font-semibold uppercase tracking-widest text-church-gray"
+          >
+            Acts 6:4 (KJV)
+          </p>
+        </div> -->
+
+        <button
+          id="closeBioFooter"
+          type="button"
+          class="mt-7 rounded-md bg-church-red px-5 py-3 text-sm font-semibold text-white transition hover:bg-church-deep"
+        >
+          Close Biography
+        </button>
+      </section>
+    </div>
+
+    <!-- =====================================================
+       VANILLA JAVASCRIPT
+  ====================================================== -->
+    <script>
+      (() => {
+    const slider = document.getElementById("church-building-slider");
+    const divider = document.getElementById("building-divider");
+    const control = document.getElementById("building-slider-control");
+
+    if (!slider || !divider || !control) return;
+
+    let dragging = false;
+
+    function setReveal(clientX) {
+      const rect = slider.getBoundingClientRect();
+      const percentage = Math.max(
+        0,
+        Math.min(100, ((clientX - rect.left) / rect.width) * 100)
+      );
+
+      slider.style.setProperty("--reveal", `${percentage}%`);
+      divider.setAttribute("aria-valuenow", Math.round(percentage));
+    }
+
+    control.addEventListener("pointerdown", (event) => {
+      dragging = true;
+      control.setPointerCapture(event.pointerId);
+      setReveal(event.clientX);
+    });
+
+    control.addEventListener("pointermove", (event) => {
+      if (dragging) setReveal(event.clientX);
+    });
+
+    control.addEventListener("pointerup", () => {
+      dragging = false;
+    });
+
+    control.addEventListener("pointercancel", () => {
+      dragging = false;
+    });
+
+    divider.addEventListener("keydown", (event) => {
+      const current = parseFloat(
+        getComputedStyle(slider).getPropertyValue("--reveal")
+      );
+      const step = event.shiftKey ? 10 : 2;
+      let next = current;
+
+      if (event.key === "ArrowLeft") next -= step;
+      else if (event.key === "ArrowRight") next += step;
+      else if (event.key === "Home") next = 0;
+      else if (event.key === "End") next = 100;
+      else return;
+
+      event.preventDefault();
+      slider.style.setProperty(
+        "--reveal",
+        `${Math.max(0, Math.min(100, next))}%`
+      );
+      divider.setAttribute("aria-valuenow", Math.round(next));
+    });
+  })();
+      // Current year in the footer
+      // document.getElementById("currentYear").textContent =
+      //   new Date().getFullYear();
+
+      // Update the month label automatically.
+      // Replace the monthly theme content manually when the church announces it.
+      const now = new Date();
+
+      document.getElementById("monthLabel").textContent =
+        new Intl.DateTimeFormat("en", {
+          month: "long",
+          year: "numeric",
+        }).format(now);
+
+      // Pastor biography modal
+      const bioModal = document.getElementById("bioModal");
+      const bioDialog = bioModal.querySelector('[role="dialog"]');
+      const openBioButton = document.getElementById("openBio");
+      const closeBioButton = document.getElementById("closeBio");
+      const closeBioFooterButton = document.getElementById("closeBioFooter");
+
+      let previousFocus = null;
+
+      function openBio() {
+        previousFocus = document.activeElement;
+
+        bioModal.classList.remove("hidden");
+        bioModal.classList.add("flex");
+        bioModal.setAttribute("aria-hidden", "false");
+
+        document.body.style.overflow = "hidden";
+        closeBioButton.focus();
+      }
+
+      function closeBio() {
+        bioModal.classList.add("hidden");
+        bioModal.classList.remove("flex");
+        bioModal.setAttribute("aria-hidden", "true");
+
+        document.body.style.overflow = "";
+
+        if (previousFocus) {
+          previousFocus.focus();
+        }
+      }
+
+      openBioButton.addEventListener("click", openBio);
+      closeBioButton.addEventListener("click", closeBio);
+      closeBioFooterButton.addEventListener("click", closeBio);
+
+      bioModal.addEventListener("click", (event) => {
+        if (event.target === bioModal) {
+          closeBio();
+        }
+      });
+
+      bioModal.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+          closeBio();
+          return;
+        }
+
+        if (event.key === "Tab") {
+          const focusable = bioDialog.querySelectorAll(
+            'a[href], button:not([disabled]), [tabindex="0"]',
+          );
+
+          const first = focusable[0];
+          const last = focusable[focusable.length - 1];
+
+          if (event.shiftKey && document.activeElement === first) {
+            event.preventDefault();
+            last.focus();
+          } else if (!event.shiftKey && document.activeElement === last) {
+            event.preventDefault();
+            first.focus();
+          }
+        }
+      });
+    </script>
+  </body>
+</html>
